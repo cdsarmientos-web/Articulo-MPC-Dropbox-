@@ -2537,7 +2537,7 @@ whose operation is given by addition in first component, to the groupoid (\ref{g
 
 
 \end{enumerate}
-\begin{thm}
+\begin{thm}\label{Theorem section zero 1}
 The deformation to the normal cone determines a commutative diagram
 % https://q.uiver.app/#q=WzAsNCxbMCwxLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMCwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiXFxwaGlfezJ9XioiXSxbMiwzLCJcXHBoaV97MX1eKiIsMl0sWzMsMF0sWzIsMV1d
 \[\begin{tikzcd}
@@ -2550,7 +2550,7 @@ The deformation to the normal cone determines a commutative diagram
 \end{tikzcd}\]
 \end{thm}
  \begin{proof}
- \textcolor{red}{Falta la prueba}
+ \textcolor{red}{We will discuss the proof of this theorem in the next section.}
  \end{proof}
  
  We wish to construct a compatible homomorphism between the $K$-theory of the groupoid $(TM\oplus TM)\oplus E$ to the $M^{2}\times E$ but by the non-fibered behavior of the last, we denied its existence. Instead, we will construct a correspondence between them as follows. Given a groupoid homomorphism there exist a correspondence that define the same homomorphism between the $K$-theory of their $C^{*}$-algebras (see \cite{MO99}, Theorem 2.1 and Theorem 2.2) \textcolor{red}{El que definan el mismo homomorfismo sigue siendo una intuicion, no tenemos prueba ni referencia de ello}. Following the construction, we consider the $H=Ker(\phi_{2})\subseteq TM\ltimes (TM\oplus E)$ which is a groupoid with the same unit space $TM\oplus E$, where
@@ -2583,13 +2583,6 @@ f(a+b-c,c,e)=(a+b,c,e)= (a+b,b,e)\cdot (b,c,e)=f(a,b,e)\cdot (b,c,e)
 \end{align*}  
   \textcolor{red}{Verificar que ACR es accion}
  \end{itemize}
-\begin{remark}
-In order to construct the previous correspondence, in \cite{MO99} there are asked seven conditions that we list and argue in our particular case:
-\begin{enumerate}
-\item
-\item 
-\end{enumerate} 
-\end{remark}
  
 Now, since the groupoids $M^{2}\times E$ and $(TM\oplus TM)\oplus E$ are Morita equivalent to the space groupoid $E\rightrightarrows E$ by the correspondences $M\times E$ and $TM\oplus E$, respectively, by composition of correspondences (see \cite{ACM21}) and using the identification 
 \begin{align*}
@@ -2630,7 +2623,7 @@ a_{R}&:= ((\pi_{2}\oplus \pi_{3})\circ\phi_{2}\times Id_{(0,1]})\sqcup ((\pi_{2}
 \end{align*}
 
 
-\begin{thm}
+\begin{thm}\label{Theorem section zero 2}
 The following is a commutative diagram square
 % https://q.uiver.app/#q=WzAsNCxbMCwwLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMSwiS157Kn0oTV57Mn1cXHRpbWVzIEUpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiZXZfezB9XnstMX1cXGNpcmMgZXZfezF9IiwyXSxbMSwwLCJcXHBoaV97Mn1eeyp9IiwyXSxbMywyLCJNb3Jfe1xccGhpX3syfX0iXSxbMSwzLCJJZCJdXQ==
 \[\begin{tikzcd}
@@ -2662,7 +2655,87 @@ The following is a commutative diagram square
 	\arrow[from=3-2, to=3-1]
 	\arrow[from=3-2, to=3-3]
 \end{tikzcd}\] 
+
+\textcolor{red}{We will discuss the proof of this theorem in the next section.}
 \end{proof}
+ 
+\subsubsection{Correspondences for KK-theory} 
+ 
+In this section mainly we present the main ideas developed in \cite{MO99} in order to construct correspondences between $C^*$-algebras from groupoid homomorphisms and groupoid correspondences. Then we discuss conditions in order to obtain related cycles in $KK$-theory and later applied the restrictions asociated to evaluations in deformations groupoids, obtain proofs of Theorem \ref{Theorem section zero 1} and Theorem \ref{Theorem section zero 2}. In \cite{MO99} there are three main theorems that under their respective assumptions get the following
+\begin{itemize}
+\item From a given correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$ between $SCLCH$-groupoids there exist a $C^{*}$ correspondence from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$.  
+\item From a continuous groupoid homomorphism $f:\mathcal{G}_{1}\to \mathcal{G}_{2}$ it is constructed a groupoid correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$.
+\item If $f$ holds an aditional condition, there exist a $C^{*}$ correspondence in such a way that it define an element of the Kasparov $K$-theory $KK(C_{r}^{*}(\mathcal{G}_{2}),C_{r}^{*}(\mathcal{G}_{1}))$. 
+\end{itemize}
+
+\noindent First we recall from \cite{MO99} the two notions of correspondence that they work.
+
+\begin{defn}
+A correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$ between the second countable locally compact Hausdorff (SCLCH) groupoids $\mathcal{G}_{i}$, $i=1,2$ is a second countable locally compact Hausdorff space $Z$ such that
+\begin{enumerate}
+\item $\mathcal{G}_{1}$ acts properly by the left on $Z$ in such a way that the anchor map $\rho:Z\to \mathcal{G}_{1}^{(0)}$ is an open map.
+\item $\mathcal{G}_{1}$ acts properly by the right on $Z$ with anchor map $\sigma:Z\to \mathcal{G}_{2}^{(0)}$.
+\item Both actions commute.
+\item The map $\rho$ induces a bijection of $Z/\mathcal{G}_{2}$ onto $\mathcal{G}_{1}^{(0)}$.
+\end{enumerate}
+\end{defn}
+
+
+\begin{defn}
+A correspondence from the $C^{*}$-algebra $A$ to the $C^{*}$-algebra $B$ is a pair $(E,\phi)$ where
+\begin{enumerate}
+\item $E$ is a right Hilbert $B$-module, i.e., $E$ is a right $B$-module with an inner product $\langle\cdot,\cdot\rangle:E\times E\to B$, such that $E$ is complete with respect to the norm $||\cdot||=(\langle \cdot , \cdot \rangle)^{\frac{1}{2}}$.
+\item $\phi:A\to \mathcal{L}_{B}(E)$ is a $*$-homomorphism, where $\mathcal{L}_{B}(E)$ denotes the $C^{*}$-algebra of bounded adjointable operators on $E$.
+\end{enumerate} 
+\end{defn}
+
+
+\begin{thm}[\cite{MO99}, Theorem 1.4]
+Given a correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$ between SCLCH-groupoids $\mathcal{G}_{i}$ with right Haar system $\lambda^{i}$ for $i=1,2$. Then there exist a correspondence from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$. 
+\end{thm}
+
+The $C^{*}$-algebras related are $A=\overline{C_{c}(\mathcal{G}_{1})}$, $B=\overline{C_{c}(\mathcal{G}_{2})}$, where the completions are respective to the reduced norms
+\begin{align*}
+||a||_{1}=\sup_{x\in \mathcal{G}_{i}^{(0)}}||\pi_{i,x}(a)||,\ \ \ \ a\in C_{c}(\mathcal{G}_{i}),
+\end{align*}
+where the representation $\pi_{i,x}:C_{c}(\mathcal{G}_{i})\to \mathcal{B}(L^{2}(\mathcal{G}_{i,x},\lambda_{x}^{i}))$, for $x\in \mathcal{G}_{i}^{(0)}$, is defined by
+\begin{align*}
+(\pi_{i,x}(a)\zeta)(\gamma)=\int_{\mathcal{G}_{i}}a(\gamma\gamma'^{-1})\zeta(\gamma')d\lambda_{x}^{i}(\gamma'), \ \ \ \ \ \ \ \gamma\in \mathcal{G}_{i,x}.
+\end{align*}
+Consider $E=\overline{C_{r}^{*}(Z)}$, where the completion is over the norm related to the $A$-valued inner product defined over the dense subset  $C_{c}(Z)$ as follows: let $\xi, \eta\in C_{c}(Z)$, $\gamma\in \mathcal{G}_{1}$ and $z\in Z$ with $r(\gamma)=\rho(z)$,
+\begin{align}
+\langle \xi,\eta \rangle (\gamma)= \int_{\mathcal{G}_{2}}\overline{\xi(z\cdot \gamma'^{-1})}\eta(\gamma^{-1}\cdot z \cdot \gamma'^{-1}) d\lambda_{\sigma(z)}^{2}(\gamma').
+\end{align}
+
+The left $B$- and right $A$- actions over $E$ are defined as follow: for $a\in C_{c}(\mathcal{G}_{1})$, $b\in C_{c}(\mathcal{G}_{2})$ and $\xi\in C_{c}(Z)$
+ 
+\begin{align}
+(b\cdot \xi)(z)=\int_{\mathcal{G}_{2}}b(\gamma^{-1})\xi(z\cdot \gamma^{-1})d\lambda_{\sigma(z)}^{2}(\gamma), \ \ \ \ \ (z\in Z) 
+\end{align} 
+ 
+\begin{align}
+(\xi\cdot a)(z)=\int_{\mathcal{G}_{1}}\xi(\gamma \cdot z) a(\gamma)d\lambda_{\rho(z)}^{1}(\gamma), \ \ \ \ \ (z\in Z)
+\end{align} 
+
+The $C^{*}$ correspondence $(E,\phi)$ is defined with $*$-homomorphism $\phi:C_{r}^{*}(\mathcal{G}_{2})\to \mathcal{L}(C_{r}^{*}(E))$ defined by
+\begin{align*}
+(\phi(b))(\xi)=b \cdot \xi, \ \ \ \ b\in C_{r}^{*}(\mathcal{G}_{2}), \ \ \xi\in E
+\end{align*} 
+ 
+ 
+  
+
+
+
+
+\begin{remark}
+In order to construct the previous correspondence, in \cite{MO99} there are asked seven conditions that we list and argue in our particular case:
+\begin{enumerate}
+\item
+\item 
+\end{enumerate} 
+\end{remark}
+
  
 \subsubsection{Long exact sequence}
 For a pair $(N,\partial N)$ we have the long exact sequence of Definition \ref{long cohom} 
@@ -2672,6 +2745,9 @@ For a pair $(N,\partial N)$ we have the long exact sequence of Definition \ref{l
 	\arrow["\partial", from=1-1, to=1-2]
 	\arrow["{j^*}", from=1-2, to=1-3]
 \end{tikzcd}\]
+
+
+
 
 \noindent with $j:(N,\emptyset)\to (N,\partial N)$ and our purpose is to show that $j^*=i_{N^{0}}!$ \textcolor{red}{No es un pull back, sino un entendimiento de una extension por cero desde $N^{0}$} and $\partial = l!$, where $l:\partial N \to C^{0}\subset N^{0}$ where $C$ its a global collar with $C\cong \partial N \times [0,1)$. Then, we have the following diagram at level of $C^*$-algebras
 % https://q.uiver.app/#q=WzAsMTUsWzEsMCwiQ14qKFxccGFydGlhbCBOIFxcdGltZXMgKDAsMSkpIl0sWzIsMCwiQ14qKFxccGFydGlhbCBOIFxcdGltZXMgWzAsMSkpIl0sWzMsMCwiQ14qKFxccGFydGlhbCBOKSJdLFs0LDAsIjAiXSxbMCwwLCIwIl0sWzEsMiwiQ14qKE5eezB9KSJdLFsyLDIsIkNeKihOKSJdLFszLDIsIkNeKihcXHBhcnRpYWwgTikiXSxbNCwyLCIwIl0sWzAsMiwiMCJdLFsxLDEsIkNeKihETkMoTl57MH0sXFxwYXJ0aWFsIE4sIGwpKSJdLFszLDEsIkNeKihcXHBhcnRpYWwgTiBcXHRpbWVzIFswLDFdKSJdLFsyLDEsIkNeKihcXG92ZXJsaW5le0R9KSJdLFs0LDEsIjAiXSxbMCwxLCIwIl0sWzQsMF0sWzAsMV0sWzEsMl0sWzIsM10sWzksNV0sWzUsNl0sWzYsN10sWzcsOF0sWzEwLDAsImV2XzAiXSxbMTAsNSwiZXZfMSIsMl0sWzExLDIsImV2XntofV97MH0iLDJdLFsxMSw3LCJldl57aH1fezF9Il0sWzEwLDEyXSxbMTIsMTFdLFsxMiwxLCJcXG92ZXJsaW5le2V2XzB9IiwyXSxbMTIsNiwiXFxvdmVybGluZXtldl8xfSJdLFsxNCwxMF0sWzExLDEzXV0=
