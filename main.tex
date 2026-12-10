@@ -2690,7 +2690,7 @@ A correspondence from the $C^{*}$-algebra $A$ to the $C^{*}$-algebra $B$ is a pa
 \end{defn}
 
 
-\begin{thm}[\cite{MO99}, Theorem 1.4]
+\begin{thm}[\cite{MO99}, Theorem 1.4]\label{Macho Teorema 1}
 Given a correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$ between SCLCH-groupoids $\mathcal{G}_{i}$ with right Haar system $\lambda^{i}$ for $i=1,2$. Then there exist a correspondence from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$. 
 \end{thm}
 
@@ -2719,23 +2719,58 @@ The left $B$- and right $A$- actions over $E$ are defined as follow: for $a\in C
 
 The $C^{*}$ correspondence $(E,\phi)$ is defined with $*$-homomorphism $\phi:C_{r}^{*}(\mathcal{G}_{2})\to \mathcal{L}(C_{r}^{*}(E))$ defined by
 \begin{align*}
-(\phi(b))(\xi)=b \cdot \xi, \ \ \ \ b\in C_{r}^{*}(\mathcal{G}_{2}), \ \ \xi\in E
+(\phi(b))(\xi)=b \cdot \xi, \ \ \ \ b\in C_{r}^{*}(\mathcal{G}_{2}), \ \ \xi\in E.
 \end{align*} 
  
  
   
-
-
-
-
-\begin{remark}
-In order to construct the previous correspondence, in \cite{MO99} there are asked seven conditions that we list and argue in our particular case:
+\begin{thm}[\cite{MO99}, Theorem 2.1]\label{Macho Teorema 2}
+Let $f:\mathcal{G}_{1}\to \mathcal{G}_{2}$ be a continuous homomorphism between SCLCH-groupoids, and consider the subgroupoid $H\rightrightarrows \mathcal{G}_{1}^{(0)}$ with $H=ker(f)=\{g\in \mathcal{G}_{1}:f(g)\in u(\mathcal{G}_{2}^{(0)})\}$. Suppose that the following conditions are satisfied:
 \begin{enumerate}
-\item
-\item 
-\end{enumerate} 
-\end{remark}
+\item The quotient map $q:\mathcal{G}_{1}\to \mathcal{G}_{1}/H$ is an open map.
+\item The map $r:\mathcal{G}_{1}\to \mathcal{G}_{1}^{(0)}$ is an open map.
+\item The map $(r,s)_{H}:H\to H^{(0)}\times H^{(0)}$ is a proper map.
+\item $f(\mathcal{G}_{1,x})=\mathcal{G}_{2,f(x)}$ for all $x\in \mathcal{G}_{1}^{(0)}$, where $\mathcal{G}_{i,x}=s^{-1}(x)\subset \mathcal{G}_{i}$ for $i=1,2$.
+\item $f$ is an open map.
+\item $f^{(0)}$ is locally one to one.
+\end{enumerate}
+Then, the space $Z=\mathcal{G}_{1}/H$ determines a groupoid correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$.
+\end{thm}
 
+
+The correspondence $Z:\mathcal{G}_{1}\to \mathcal{G}_{2}$ is constructed and proved in \cite{MO99} with the following groupoid actions. The left $\mathcal{G}_{1}$-action has anchor map $\rho:Z\to \mathcal{G}_{1}^{(0)}$ where $\rho(q(\gamma))=r(\gamma)$ for any $q(\gamma)\in Z$. Then the left action is defined by
+\begin{align*}
+\gamma_{1}\cdot q(\gamma):= q(\gamma_{1}\gamma), \ \ \ \ s(\gamma_{1})=\rho(q(\gamma))\in \mathcal{G}_{1}^{(0)}.
+\end{align*}
+Right $\mathcal{G}_{2}$-action is defined with anchor map $\rho:Z\to \mathcal{G}_{2}^{(0)}$ such that $\sigma(q(\gamma))=s\circ f(\gamma)$ for any $q(\gamma)\in Z$, and with operation given for any $q(\gamma)\in Z$ and $\gamma_{2}\in \mathcal{G}_{2}$ such that $\sigma(q(\gamma))=r(\gamma_{2})\in \mathcal{G}_{2}$ by
+\begin{align*}
+q(\gamma)\cdot \gamma_{2}:=q(\gamma'), \ \ \ \ \text{where $\gamma'\in \mathcal{G}_{1}$ holds that }f(\gamma')=f(\gamma)\gamma_{2}. 
+\end{align*}
+Such that $\gamma'$ exists by the following argument: since $f(\gamma)$ and $\gamma_{2}$ are composable morphisms in $\mathcal{G}_{2}$, we have that $\gamma_{2}^{-1}f(\gamma)^{-1}=(f(\gamma)\gamma_{2})^{-1}\in \mathcal{G}_{2,f(r(\gamma))}$. By the fourth condition of Theorem \ref{Macho Teorema 2}, there exist $\hat{\gamma}\in \mathcal{G}_{1,r(\gamma)}$ such that $f(\hat{\gamma}^{-1})= f(\gamma)\gamma_{2}$.
+ 
+ 
+\begin{thm}[\cite{MO99}, Theorem 2.2]\label{Macho Teorema 3}
+If in addition to the assumptions of Theorem \ref{Macho Teorema 2} we consider that the SCLCH-groupoids $\mathcal{G}_{i}$ has a right Haar system $\lambda^{i}$, and that $f^{(0)}:\mathcal{G}_{1}\to \mathcal{G}_{2}$ is a proper map. Then there exist a correspondence $(E,\phi)$ from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$ such that $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$, i.e., $(E,\phi,0)\in KK(C_{r}^(\mathcal{G}_{2}),C_{r}^{*}(\mathcal{G}_{1}))$.
+\end{thm} 
+ 
+In Theorem \ref{Macho Teorema 3}, the correspondence is constructed such as in Theorem \ref{Macho Teorema 1} and $\mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ is defined as the closure in $\mathcal{L}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ of the linear span of $\{\theta_{\xi,\eta}:\xi,\eta\in E\}$, where $\theta_{\xi,\eta}\in \mathcal{L}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ is defined as $\theta_{\xi,\eta}(\zeta)=\xi\cdot \langle \eta,\zeta\rangle$, that is, for $\zeta\in E$ and $z\in Z$, by
+\begin{align*}
+\theta_{\xi,\eta}(\zeta)(z)&=(\xi\langle \eta,\zeta\rangle)(z)=\int_{\mathcal{G}_{1}}\xi(\gamma \cdot z) \langle \eta,\zeta\rangle(\gamma)d\lambda_{\rho(z)}^{1}(\gamma)\\
+&=\int_{\mathcal{G}_{1}}\xi(\gamma \cdot z) \left( \int_{\mathcal{G}_{2}}\overline{\eta(z\cdot \gamma'^{-1})}\zeta(\gamma^{-1}\cdot z \cdot \gamma'^{-1}) d\lambda_{\sigma(z)}^{2}(\gamma')\right)d\lambda_{\rho(z)}^{1}(\gamma)
+\end{align*}
+ 
+ 
+An element of the $KK(B,A)$ is a triple $(E,\phi, F)$ called a cycle where $(E,\phi)$ is a $C^{*}$ correspondence and $F$ is a Fredholm operator, i.e., it is an adjointable odd operator that holds:
+\begin{enumerate}
+\item $\phi(a)(F-F^{*})\in \mathcal{K}_{A}(E)$.
+\item $[\phi(a),F]\in \mathcal{K}_{A}(E)$.
+\item $\phi(a)(F^{2}-1)\in \mathcal{K}_{A}(E)$.
+\end{enumerate} 
+In this manner, the conclusion $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ implies that $0$ is a Fredholm operator in this case, and $(E,\phi, 0)$ determine an element in the Kasparov $K$-theory. 
+ 
+ 
+ 
+ 
  
 \subsubsection{Long exact sequence}
 For a pair $(N,\partial N)$ we have the long exact sequence of Definition \ref{long cohom} 
