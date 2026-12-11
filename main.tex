@@ -2532,21 +2532,20 @@ whose operation is given by addition in first component, to the groupoid (\ref{g
 \end{align*}
 \item The normal groupoid $TM\ltimes s_E^*TE\cong TM\ltimes (TM\oplus E)\rightrightarrows TM\oplus E$ has as groupoid structure maps $s=\pi_{2}\oplus \pi_{3}$ and $t=\pi_{1}\ltimes (\pi_{2}\oplus \pi_{3})=(\pi_{1}+\pi_{2})\oplus \pi_{3}$ by the fact that in this case the action of $TM$ over $TM\oplus E$ is given by $ds_{E}=Id_{TM}\oplus 0$ previously described. There exist a groupoid map from $TM\ltimes (TM\oplus E)$ to $(TM\oplus TM)\oplus E$ given by identity on units and 
 \begin{align}
-\phi_{2}:TM\ltimes (TM\oplus E)\to (TM\oplus TM)\oplus E: (a,b,e)\mapsto (a+b,b,e)
+\phi_{2}:TM\ltimes (TM\oplus E)\to (TM\oplus TM)\oplus E: (a,b,e)\mapsto (a+b,b,e).
 \end{align}
-
 
 \end{enumerate}
 \begin{thm}\label{Theorem section zero 1}
 The deformation to the normal cone determines a commutative diagram
-% https://q.uiver.app/#q=WzAsNCxbMCwxLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMCwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiXFxwaGlfezJ9XioiXSxbMiwzLCJcXHBoaV97MX1eKiIsMl0sWzMsMF0sWzIsMV1d
+% https://q.uiver.app/#q=WzAsNCxbMCwxLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMCwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiQ29ycl97XFxwaGlfezF9fSJdLFsyLDMsIkNvcnJfe1xccGhpX3sxfX0iLDJdLFszLDAsIkluZCJdLFsyLDEsIklkIl1d
 \[\begin{tikzcd}
 	{K^{*}(TM\oplus (TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)} \\
 	{K^{*}(TM\ltimes (TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)}
-	\arrow[from=1-1, to=2-1]
-	\arrow["{\phi_{1}^*}"', from=1-2, to=1-1]
-	\arrow[from=1-2, to=2-2]
-	\arrow["{\phi_{2}^*}", from=2-2, to=2-1]
+	\arrow["Ind", from=1-1, to=2-1]
+	\arrow["{Corr_{\phi_{1}}}"', from=1-2, to=1-1]
+	\arrow["Id", from=1-2, to=2-2]
+	\arrow["{Corr_{\phi_{1}}}", from=2-2, to=2-1]
 \end{tikzcd}\]
 \end{thm}
  \begin{proof}
@@ -2729,7 +2728,7 @@ Let $f:\mathcal{G}_{1}\to \mathcal{G}_{2}$ be a continuous homomorphism between 
 \begin{enumerate}
 \item The quotient map $q:\mathcal{G}_{1}\to \mathcal{G}_{1}/H$ is an open map.
 \item The map $r:\mathcal{G}_{1}\to \mathcal{G}_{1}^{(0)}$ is an open map.
-\item The map $(r,s)_{H}:H\to H^{(0)}\times H^{(0)}$ is a proper map.
+\item The map $(r,s)_{H}=(r|_{H},s|_{H}):H\to H^{(0)}\times H^{(0)}$ is a proper map.
 \item $f(\mathcal{G}_{1,x})=\mathcal{G}_{2,f(x)}$ for all $x\in \mathcal{G}_{1}^{(0)}$, where $\mathcal{G}_{i,x}=s^{-1}(x)\subset \mathcal{G}_{i}$ for $i=1,2$.
 \item $f$ is an open map.
 \item $f^{(0)}$ is locally one to one.
@@ -2772,6 +2771,26 @@ In this manner, the conclusion $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal
 \textcolor{red}{Composicion de ciclos de kasparov} 
 
 
+
+In the case of Theorem \ref{Theorem section zero 1} in order to apply the Theorem \ref{Macho Teorema 3} to prove the commutativity of the diagram by Kasparov product, we show that $\phi_{1}$ and $\phi_{2}$ satisfy the required conditions.   
+\begin{enumerate}
+\item Since $Img(\phi_{1})=u(TM\oplus E)\subset (TM\oplus TM)\oplus E$, we have that $Ker(\phi_{1})= TM\oplus (TM\oplus E)$ therefore $$Z_{1}=(TM\oplus (TM\oplus E))/Ker(\phi_{1})\cong TM\oplus E,$$ because the operation is given by fiber sum in the first component and $q_{1}=\pi_{2}\oplus \pi_{3}: TM\oplus (TM\oplus E)\to TM\oplus E$, which is an open map. For $Ker(\phi_{2})=\{(0,b,e)\in TM\oplus(TM\oplus E)\}\cong TM\oplus E$, we have that 
+$$Z_{2}=(TM\ltimes (TM\oplus E))/Ker(\phi_{2})\cong TM\ltimes (TM\oplus E),$$ because for $(a,b,e)\in TM\ltimes (TM\oplus E)$, a composable groupoid element has the form $(c,b-c,e)$, with composition $(a,b,e)\cdot (c,b-c,e)=(a,b-c,e)$, and if $(c,b-c,e)\in Ker(\phi_{2})$, then $c=0$ and the action of $Ker(\phi_{2})$ by right composition is trivial. Then $q_{2}=Id_{TM\ltimes (TM\oplus E)}$, which is open.
+
+\item The target map of $TM\oplus (TM\oplus E)$ is $\pi_{2}\oplus \pi_{3}$, and target map of $TM\ltimes (TM\oplus E)$ is $\pi_{1}+\pi_{2}\oplus \pi_{3}$, both open maps.
+
+\item For $\phi_{1}$, $r_{Ker(\phi_{1})}=(\pi_{2}\oplus \pi_{3},\pi_{2}\oplus \pi_{3})$ \textcolor{red}{is no proper}, and for $\phi_{2}$, $r_{Ker(\phi_{1})}\cong Id_{TM\oplus E}$, which is proper.
+
+\item For $(b,e)\in TM\oplus E$, we have that $TM\oplus (TM\oplus E)_{(b,e)} = TM\oplus (b,e)$ and $ TM\ltimes (TM\oplus E)_{(b,e)} = TM\ltimes (b,e)$, then
+\begin{align*}
+\phi_{1}(TM\oplus (TM\oplus E)_{(b,e)})&=\{(b,b,e)\}\textcolor{red}{\subset ((TM\oplus TM)\oplus E)_{(b,e)}}\\
+\phi_{2}(TM\ltimes (TM\oplus E)_{(b,e)})&=TM\oplus (b,e)= ((TM\oplus TM)\oplus E)_{(b,e)}
+\end{align*}
+
+\item $\phi_{1}$ is an open map if $u(TM\oplus E)$ is an open of $(TM\oplus TM) \oplus E$.    By the other hand $\phi_{2}\cong \pi_{1}+\pi_{2}\oplus \pi_{3}$ is an open map.
+
+\item In both cases, $\phi_{1}^{(0)}=\phi_{2}^{(0)}= Id_{TM\oplus E}$ are injective and proper. \textcolor{red}{Aclarar que podemos considerar la topologia heredada del producto}
+\end{enumerate}
 
  
 \subsubsection{Long exact sequence}
