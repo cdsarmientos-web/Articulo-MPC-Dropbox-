@@ -2538,21 +2538,32 @@ whose operation is given by addition in first component, to the groupoid (\ref{g
 \end{enumerate}
 \begin{thm}\label{Theorem section zero 1}
 The deformation to the normal cone determines a commutative diagram
-% https://q.uiver.app/#q=WzAsNCxbMCwxLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMCwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiQ29ycl97XFxwaGlfezF9fSJdLFsyLDMsIkNvcnJfe1xccGhpX3sxfX0iLDJdLFszLDAsIkluZCJdLFsyLDEsIklkIl1d
+% https://q.uiver.app/#q=WzAsOCxbMCwzLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMywiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMiwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzAsMSwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzAsMCwiS157Kn0oVE1eeyp9XFxvcGx1cyAoVE1cXG9wbHVzIEUpKSJdLFsxLDAsIkteeyp9KE0pIl0sWzEsMSwiS157Kn0oRSkiXSxbMSwwLCJDb3JyX3tcXHBoaV97Mn19Il0sWzMsMCwiSW5kIiwyXSxbMiwxLCJJZCJdLFs0LDMsIkRlZiIsMl0sWzUsNCwiXFxtYXRoY2Fse0Z9IiwyXSxbNiw1LCJUaF97VE1eeyp9XFxvcGx1cyAoVE1cXG9wbHVzIEUpfSIsMl0sWzYsNywiVGhfe0V9Il0sWzcsMiwiTW9yaXRhIl1d
 \[\begin{tikzcd}
+	{K^{*}(TM^{*}\oplus (TM\oplus E))} & {K^{*}(M)} \\
+	{K^{*}(TM\oplus (TM\oplus E))} & {K^{*}(E)} \\
 	{K^{*}(TM\oplus (TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)} \\
 	{K^{*}(TM\ltimes (TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)}
-	\arrow["Ind", from=1-1, to=2-1]
-	\arrow["{Corr_{\phi_{1}}}"', from=1-2, to=1-1]
-	\arrow["Id", from=1-2, to=2-2]
-	\arrow["{Corr_{\phi_{1}}}", from=2-2, to=2-1]
+	\arrow["{\mathcal{F}}"', from=1-1, to=2-1]
+	\arrow["{Th_{TM^{*}\oplus (TM\oplus E)}}"', from=1-2, to=1-1]
+	\arrow["{Th_{E}}", from=1-2, to=2-2]
+	\arrow["Def"', from=2-1, to=3-1]
+	\arrow["Morita", from=2-2, to=3-2]
+	\arrow["Ind"', from=3-1, to=4-1]
+	\arrow["Id", from=3-2, to=4-2]
+	\arrow["{Corr_{\phi_{2}}}", from=4-2, to=4-1]
 \end{tikzcd}\]
 \end{thm}
  \begin{proof}
- \textcolor{red}{We will discuss the proof of this theorem in the next section.}
+ \textcolor{red}{Prueba pendiente.}
  \end{proof}
  
- We wish to construct a compatible homomorphism between the $K$-theory of the groupoid $(TM\oplus TM)\oplus E$ to the $M^{2}\times E$ but by the non-fibered behavior of the last, we denied its existence. Instead, we will construct a correspondence between them as follows. Given a groupoid homomorphism there exist a correspondence that define the same homomorphism between the $K$-theory of their $C^{*}$-algebras (see \cite{MO99}, Theorem 2.1 and Theorem 2.2) \textcolor{red}{El que definan el mismo homomorfismo sigue siendo una intuicion, no tenemos prueba ni referencia de ello}. Following the construction, we consider the $H=Ker(\phi_{2})\subseteq TM\ltimes (TM\oplus E)$ which is a groupoid with the same unit space $TM\oplus E$, where
+\begin{remark}
+We wish to construct a compatible homomorphism between the $K$-theory of the groupoid $(TM\oplus TM)\oplus E$ to the $M^{2}\times E$ but by the non-fibered behavior of the last, we denied its existence.
+\end{remark}
+ 
+ 
+ We consider a correspondence $Corr_{\phi_{2}}$ as follows. Given a groupoid homomorphism there exist a correspondence that define an homomorphism between the $K$-theory of their $C^{*}$-algebras (see \cite{MO99}, Theorem 2.1 and Theorem 2.2). Following the construction, we consider the $H=Ker(\phi_{2})\subseteq TM\ltimes (TM\oplus E)$ which is a groupoid with the same unit space $TM\oplus E$, where
 \begin{align*}
 Ker(\phi_{2})&=\{g\in TM\ltimes (TM\oplus E): \phi_{2}(g)=u(\pi_{2}\oplus \pi_{3}(g))\}\\
 &=\{(a,b,e)\in TM\ltimes (TM\oplus E): (a+b,b,e)=(b,b,e)\}\\
@@ -2587,7 +2598,7 @@ Now, since the groupoids $M^{2}\times E$ and $(TM\oplus TM)\oplus E$ are Morita 
 \begin{align*}
 (M\times E)\ _{\pi_{2}}\times_{\pi_{2}} (TM\oplus E) /trivial \cong M\times (TM\oplus E)
 \end{align*}
-we get the Morita equivalence
+we get the Morita equivalence $(Mor^{E}_{(TM\oplus TM)\oplus E})^{-1}\circ Mor_{M^{2}\times E}^{E}$ by the correspondence
 % https://q.uiver.app/#q=WzAsNSxbMCwwLCJNXnsyfVxcdGltZXMgRSJdLFswLDEsIk1cXHRpbWVzIEUiXSxbMSwwLCJNXFx0aW1lcyhUTVxcb3BsdXMgRSkiXSxbMiwwLCIoVE1cXG9wbHVzIFRNKVxcb3BsdXMgRSJdLFsyLDEsIlRNXFxvcGx1cyBFIl0sWzAsMSwiXFxwaV97Mn1cXHRpbWVzIFxccGlfezN9IiwwLHsib2Zmc2V0IjotM31dLFswLDEsIlxccGlfezF9XFx0aW1lcyBcXHBpX3szfSIsMix7Im9mZnNldCI6M31dLFsyLDEsIlxccGlfezF9XFx0aW1lcyBcXHBpX3szfSJdLFszLDQsIlxccGlfezJ9XFx0aW1lcyBcXHBpX3szfSIsMCx7Im9mZnNldCI6LTN9XSxbMyw0LCJcXHBpX3sxfVxcdGltZXMgXFxwaV97M30iLDIseyJvZmZzZXQiOjN9XSxbMiw0LCJcXHBpX3syfVxcb3BsdXMgXFxwaV97M30iLDJdXQ==
 \[\begin{tikzcd}
 	{M^{2}\times E} & {M\times(TM\oplus E)} & {(TM\oplus TM)\oplus E} \\
@@ -2624,37 +2635,19 @@ a_{R}&:= ((\pi_{2}\oplus \pi_{3})\circ\phi_{2}\times Id_{(0,1]})\sqcup ((\pi_{2}
 
 \begin{thm}\label{Theorem section zero 2}
 The following is a commutative diagram square
-% https://q.uiver.app/#q=WzAsNCxbMCwwLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMSwiS157Kn0oTV57Mn1cXHRpbWVzIEUpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiZXZfezB9XnstMX1cXGNpcmMgZXZfezF9IiwyXSxbMSwwLCJcXHBoaV97Mn1eeyp9IiwyXSxbMywyLCJNb3Jfe1xccGhpX3syfX0iXSxbMSwzLCJJZCJdXQ==
+% https://q.uiver.app/#q=WzAsNCxbMCwwLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMCwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMSwiS157Kn0oTV57Mn1cXHRpbWVzIEUpIl0sWzEsMSwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiZXZfezB9XnstMX1cXGNpcmMgZXZfezF9IiwyXSxbMSwwLCJDb3JyX3tcXHBoaV97Mn19IiwyXSxbMywyLCIoTW9yXntFfV97KFRNXFxvcGx1cyBUTSlcXG9wbHVzIEV9KV57LTF9XFxjaXJjIE1vcl97TV57Mn1cXHRpbWVzIEV9XntFfSJdLFsxLDMsIklkIl1d
 \[\begin{tikzcd}
 	{K^{*}(TM\ltimes (TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)} \\
 	{K^{*}(M^{2}\times E)} & {K^{*}((TM\oplus TM)\oplus E)}
 	\arrow["{ev_{0}^{-1}\circ ev_{1}}"', from=1-1, to=2-1]
-	\arrow["{\phi_{2}^{*}}"', from=1-2, to=1-1]
+	\arrow["{Corr_{\phi_{2}}}"', from=1-2, to=1-1]
 	\arrow["Id", from=1-2, to=2-2]
-	\arrow["{Mor_{\phi_{2}}}", from=2-2, to=2-1]
-\end{tikzcd}\] 
+	\arrow["{(Mor^{E}_{(TM\oplus TM)\oplus E})^{-1}\circ Mor_{M^{2}\times E}^{E}}", from=2-2, to=2-1]
+\end{tikzcd}\]
 \end{thm}
 
 \begin{proof}
-% https://q.uiver.app/#q=WzAsOSxbMCwwLCJDXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzIsMCwiQ157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiQ157Kn0oTV57Mn1cXHRpbWVzIEUpIl0sWzIsMiwiQ157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMSwiQ157Kn0oRE5DKFxcRGVsdGFfe019XFx0aW1lcyBzX3tFfSkpIl0sWzIsMSwiQ157Kn0oRE5DKElkX3soVE1cXG9wbHVzIFRNKVxcb3BsdXMgRX0pKSJdLFsxLDEsIkNeeyp9KEROQyhcXHRoZXRhKSkiXSxbMSwyLCJDXnsqfShNXFx0aW1lcyhUTVxcb3BsdXMgRSkpIl0sWzEsMCwiQ157Kn0oVE1cXGx0aW1lcyAoVE1cXG9wbHVzIEUpKSJdLFs0LDAsImV2X3swfSJdLFs0LDIsImV2X3sxfSIsMl0sWzUsMSwiZXZfezB9IiwyXSxbNSwzLCJldl97MX0iXSxbNywzXSxbNywyXSxbNiw0XSxbNiw1XSxbNiw3XSxbMSw4XSxbOCwwXSxbNiw4XV0=
-\[\begin{tikzcd}
-	{C^{*}(TM\ltimes (TM\oplus E))} & {C^{*}(TM\ltimes (TM\oplus E))} & {C^{*}((TM\oplus TM)\oplus E)} \\
-	{C^{*}(DNC(\Delta_{M}\times s_{E}))} & {C^{*}(DNC(\theta))} & {C^{*}(DNC(Id_{(TM\oplus TM)\oplus E}))} \\
-	{C^{*}(M^{2}\times E)} & {C^{*}(M\times(TM\oplus E))} & {C^{*}((TM\oplus TM)\oplus E)}
-	\arrow[from=1-2, to=1-1]
-	\arrow[from=1-3, to=1-2]
-	\arrow["{ev_{0}}", from=2-1, to=1-1]
-	\arrow["{ev_{1}}"', from=2-1, to=3-1]
-	\arrow[from=2-2, to=1-2]
-	\arrow[from=2-2, to=2-1]
-	\arrow[from=2-2, to=2-3]
-	\arrow[from=2-2, to=3-2]
-	\arrow["{ev_{0}}"', from=2-3, to=1-3]
-	\arrow["{ev_{1}}", from=2-3, to=3-3]
-	\arrow[from=3-2, to=3-1]
-	\arrow[from=3-2, to=3-3]
-\end{tikzcd}\] 
-
+The right identity of $K$-theory groups is obtained as a deformation index $ev_{0}^{-1}\circ ev_{1}$  of a deformation to the normal cone induced by an identity as an embedding. Commutativity of the square follows from a Kasparov product of related cycles argument that wewill datail in the next section.
 \textcolor{red}{We will discuss the proof of this theorem in the next section.}
 \end{proof}
  
@@ -2749,7 +2742,7 @@ Such that $\gamma'$ exists by the following argument: since $f(\gamma)$ and $\ga
  
  
 \begin{thm}[\cite{MO99}, Theorem 2.2]\label{Macho Teorema 3}
-If in addition to the assumptions of Theorem \ref{Macho Teorema 2} we consider that the SCLCH-groupoids $\mathcal{G}_{i}$ has a right Haar system $\lambda^{i}$, and that $f^{(0)}:\mathcal{G}_{1}\to \mathcal{G}_{2}$ is a proper map. Then there exist a correspondence $(E,\phi)$ from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$ such that $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$, i.e., $(E,\phi,0)\in KK(C_{r}^(\mathcal{G}_{2}),C_{r}^{*}(\mathcal{G}_{1}))$.
+If in addition to the assumptions of Theorem \ref{Macho Teorema 2} we consider that the SCLCH-groupoids $\mathcal{G}_{i}$ has a right Haar system $\lambda^{i}$, and that $f^{(0)}:\mathcal{G}_{1}\to \mathcal{G}_{2}$ is a proper map. Then there exist a correspondence $(E,\phi)$ from $C_{r}^{*}(\mathcal{G}_{2})$ to $C_{r}^{*}(\mathcal{G}_{1})$ such that $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$, i.e., $(E,\phi,0)\in KK(C_{r}^*(\mathcal{G}_{2}),C_{r}^{*}(\mathcal{G}_{1}))$.
 \end{thm} 
  
 In Theorem \ref{Macho Teorema 3}, the correspondence is constructed such as in Theorem \ref{Macho Teorema 1} and $\mathcal{K}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ is defined as the closure in $\mathcal{L}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ of the linear span of $\{\theta_{\xi,\eta}:\xi,\eta\in E\}$, where $\theta_{\xi,\eta}\in \mathcal{L}_{C_{r}^{*}(\mathcal{G}_{1})}(E)$ is defined as $\theta_{\xi,\eta}(\zeta)=\xi\cdot \langle \eta,\zeta\rangle$, that is, for $\zeta\in E$ and $z\in Z$, by
@@ -2772,26 +2765,41 @@ In this manner, the conclusion $Img(\phi)\subset \mathcal{K}_{C_{r}^{*}(\mathcal
 
 
 
-In the case of Theorem \ref{Theorem section zero 1} in order to apply the Theorem \ref{Macho Teorema 3} to prove the commutativity of the diagram by Kasparov product, we show that $\phi_{1}$ and $\phi_{2}$ satisfy the required conditions.   
+In the case of Theorem \ref{Theorem section zero 2} in order to apply the Theorem \ref{Macho Teorema 3} to prove the commutativity of the diagram by Kasparov product, we show that $\phi_{2}$ satisfy the required conditions.   
 \begin{enumerate}
-\item Since $Img(\phi_{1})=u(TM\oplus E)\subset (TM\oplus TM)\oplus E$, we have that $Ker(\phi_{1})= TM\oplus (TM\oplus E)$ therefore $$Z_{1}=(TM\oplus (TM\oplus E))/Ker(\phi_{1})\cong TM\oplus E,$$ because the operation is given by fiber sum in the first component and $q_{1}=\pi_{2}\oplus \pi_{3}: TM\oplus (TM\oplus E)\to TM\oplus E$, which is an open map. For $Ker(\phi_{2})=\{(0,b,e)\in TM\oplus(TM\oplus E)\}\cong TM\oplus E$, we have that 
-$$Z_{2}=(TM\ltimes (TM\oplus E))/Ker(\phi_{2})\cong TM\ltimes (TM\oplus E),$$ because for $(a,b,e)\in TM\ltimes (TM\oplus E)$, a composable groupoid element has the form $(c,b-c,e)$, with composition $(a,b,e)\cdot (c,b-c,e)=(a,b-c,e)$, and if $(c,b-c,e)\in Ker(\phi_{2})$, then $c=0$ and the action of $Ker(\phi_{2})$ by right composition is trivial. Then $q_{2}=Id_{TM\ltimes (TM\oplus E)}$, which is open.
+\item We have that 
+$Z_{2}=(TM\ltimes (TM\oplus E))/Ker(\phi_{2})\cong TM\ltimes (TM\oplus E),$ because for $(a,b,e)\in TM\ltimes (TM\oplus E)$, a composable groupoid element has the form $(c,b-c,e)$, with composition $(a,b,e)\cdot (c,b-c,e)=(a,b-c,e)$, and if $(c,b-c,e)\in Ker(\phi_{2})$, then $c=0$ and the action of $Ker(\phi_{2})$ by right composition is trivial. Then $q_{2}=Id_{TM\ltimes (TM\oplus E)}$, which is open.
 
-\item The target map of $TM\oplus (TM\oplus E)$ is $\pi_{2}\oplus \pi_{3}$, and target map of $TM\ltimes (TM\oplus E)$ is $\pi_{1}+\pi_{2}\oplus \pi_{3}$, both open maps.
+\item The target map of $TM\ltimes (TM\oplus E)$ is $\pi_{1}+\pi_{2}\oplus \pi_{3}$, which is an open map.
 
-\item For $\phi_{1}$, $r_{Ker(\phi_{1})}=(\pi_{2}\oplus \pi_{3},\pi_{2}\oplus \pi_{3})$ \textcolor{red}{is no proper}, and for $\phi_{2}$, $r_{Ker(\phi_{1})}\cong Id_{TM\oplus E}$, which is proper.
+\item For $\phi_{2}$, $r_{Ker(\phi_{1})}\cong Id_{TM\oplus E}$, which is proper.
 
-\item For $(b,e)\in TM\oplus E$, we have that $TM\oplus (TM\oplus E)_{(b,e)} = TM\oplus (b,e)$ and $ TM\ltimes (TM\oplus E)_{(b,e)} = TM\ltimes (b,e)$, then
+\item For $(b,e)\in TM\oplus E$, we have that $ TM\ltimes (TM\oplus E)_{(b,e)} = TM\ltimes (b,e)$, then
 \begin{align*}
-\phi_{1}(TM\oplus (TM\oplus E)_{(b,e)})&=\{(b,b,e)\}\textcolor{red}{\subset ((TM\oplus TM)\oplus E)_{(b,e)}}\\
-\phi_{2}(TM\ltimes (TM\oplus E)_{(b,e)})&=TM\oplus (b,e)= ((TM\oplus TM)\oplus E)_{(b,e)}
+\phi_{2}(TM\ltimes (TM\oplus E)_{(b,e)})=TM\oplus (b,e)= ((TM\oplus TM)\oplus E)_{(b,e)}.
 \end{align*}
 
-\item $\phi_{1}$ is an open map if $u(TM\oplus E)$ is an open of $(TM\oplus TM) \oplus E$.    By the other hand $\phi_{2}\cong \pi_{1}+\pi_{2}\oplus \pi_{3}$ is an open map.
+\item $\phi_{2}\cong \pi_{1}+\pi_{2}\oplus \pi_{3}$ is an open map.
 
-\item In both cases, $\phi_{1}^{(0)}=\phi_{2}^{(0)}= Id_{TM\oplus E}$ are injective and proper. \textcolor{red}{Aclarar que podemos considerar la topologia heredada del producto}
+\item $\phi_{2}^{(0)}= Id_{TM\oplus E}$ is injective and proper. \textcolor{red}{Aclarar que podemos considerar la topologia heredada del producto}
 \end{enumerate}
+Therefore, by Theorem \ref{Macho Teorema 3} we obtain from $\phi_{2}$, a Kasparov cycle $(E,\phi_E,0)\in KK(C_{r}^{*}((TM\oplus TM)\oplus E),C_{r}^{*}(TM\ltimes (TM\oplus E)))$, where $$E=C_{r}^{*}(TM\ltimes (TM\oplus E))$$
+and $\phi: C_{r}^{*}((TM\oplus TM)\oplus E) \to \mathcal{L}_{C_{r}^{*}(TM\ltimes (TM\oplus E))}(C_{r}^{*}(TM\ltimes (TM\oplus E)))$ is defined by
+\begin{align*}
+\phi(f):&C_{r}^{*}(TM\ltimes (TM\oplus E))\to C_{r}^{*}(TM\ltimes (TM\oplus E))\\
+&a\mapsto (f\cdot a) 
+\end{align*}
+ where 
+ 
+ \begin{align*}
+ (f\cdot a)(v,w,e)&=\int_{TM\ltimes (TM\oplus E)}f((u,v+w,e)\cdot(v,w,e))a((u,v+w,e))d\lambda^{1}_{\pi_{1}\oplus\pi_{3}(v,w,e)}(u,v,e)\\
+ &= \int_{TM\ltimes (TM\oplus E)}f((u+v,w,e))a((u,v+w,e))d\lambda^{1}_{(v,e)}(u,v,e)
+ \end{align*}
 
+\textcolor{red}{coincide con el producto convolucion?} 
+ 
+$$(f*g)(\gamma):=\int_{\gamma_1\circ \gamma_2=\gamma}f(\gamma_1)g(\gamma_2) d\mu=\int_{\gamma_2\in\mathcal{G}_{s(\gamma)}}f(\gamma\circ \gamma_2^{-1})g(\gamma_2) d\mu$$
+ 
  
 \subsubsection{Long exact sequence}
 For a pair $(N,\partial N)$ we have the long exact sequence of Definition \ref{long cohom} 
