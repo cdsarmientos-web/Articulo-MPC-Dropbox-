@@ -3397,9 +3397,9 @@ If $H\leq \Gamma$ is a finite subgroup, then $$K^{pf}_{*}(\Gamma/H;\Gamma)\cong 
 \end{prop}
 \begin{proof}
 Given a $[M,\emptyset,\pi_{M},x_{M}]\in K^{pf}_{*}(\Gamma/H;\Gamma)$, consider the following generalized morphism
-% https://q.uiver.app/#q=WzAsNSxbMCwwLCJNXFx0aW1lc197XFxHYW1tYS9IfShcXEdhbW1hL0hcXHJ0aW1lcyBcXEdhbW1hKSJdLFsyLDAsIlxcd2lkZXRpbGRle019X3tcXEdhbW1hfVxccnRpbWVzIEgiXSxbMSwwLCJNXFx0aW1lc197XFxHYW1tYS9IfVxcR2FtbWEiXSxbMCwxLCJNIl0sWzIsMSwiXFx3aWRldGlsZGV7TX1fe1xcR2FtbWF9Il0sWzIsNCwiXFx3aWRldGlsZGV7XFxwaX0iLDJdLFsyLDMsIlxccGlfezF9Il0sWzAsMywiIiwyLHsib2Zmc2V0IjotM31dLFswLDMsIiIsMix7Im9mZnNldCI6M31dLFsxLDQsIiIsMix7Im9mZnNldCI6LTN9XSxbMSw0LCIiLDIseyJvZmZzZXQiOjN9XV0=
+% https://q.uiver.app/#q=WzAsNSxbMCwwLCJNXFxydGltZXMgXFxHYW1tYSJdLFsyLDAsIlxcd2lkZXRpbGRle019X3tcXEdhbW1hfVxccnRpbWVzIEgiXSxbMSwwLCJNXFx0aW1lc197XFxHYW1tYS9IfVxcR2FtbWEiXSxbMCwxLCJNIl0sWzIsMSwiXFx3aWRldGlsZGV7TX1fe1xcR2FtbWF9Il0sWzIsNCwiXFx3aWRldGlsZGV7XFxwaX0iLDJdLFsyLDMsIlxccGlfezF9Il0sWzAsMywiIiwyLHsib2Zmc2V0IjotM31dLFswLDMsIiIsMix7Im9mZnNldCI6M31dLFsxLDQsIiIsMix7Im9mZnNldCI6LTN9XSxbMSw0LCIiLDIseyJvZmZzZXQiOjN9XV0=
 \[\begin{tikzcd}
-	{M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma)} & {M\times_{\Gamma/H}\Gamma} & {\widetilde{M}_{\Gamma}\rtimes H} \\
+	{M\rtimes \Gamma} & {M\times_{\Gamma/H}\Gamma} & {\widetilde{M}_{\Gamma}\rtimes H} \\
 	M && {\widetilde{M}_{\Gamma}}
 	\arrow[shift left=3, from=1-1, to=2-1]
 	\arrow[shift right=3, from=1-1, to=2-1]
@@ -3408,20 +3408,37 @@ Given a $[M,\emptyset,\pi_{M},x_{M}]\in K^{pf}_{*}(\Gamma/H;\Gamma)$, consider t
 	\arrow[shift left=3, from=1-3, to=2-3]
 	\arrow[shift right=3, from=1-3, to=2-3]
 \end{tikzcd}\]
-where $(m,(\pi_{M}(m),\gamma))\in M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma)\rightrightarrows M$ is defined by $$s((m,(\pi_{M}(m),\gamma)))=m\gamma\ \ \ \text{and}\ \ \ t((m,(\pi_{M}(m),\gamma)))=m,$$ i.e., $s$ is the action and $t$ is given by first projection \textcolor{red}{Esto es $M\rtimes \Gamma$, lo simplificamos?}. Also, we have that $$M\times_{\Gamma/H}\Gamma:=\{(m,\gamma)\in M \times \Gamma: \pi_{M}(m)=[\gamma]\}$$ with $\Gamma$-action given by $(m,\gamma)\cdot \gamma'= (m \cdot \gamma',\gamma \gamma')$ (this is well defined since $\pi_{M}$ is $\Gamma$-equivariant and $\Gamma/H$ is understood as right cosets) and $$\widetilde{M}_{\Gamma}:= (M\times_{\Gamma/H}\Gamma)/\Gamma$$ is the space of $\Gamma$-orbits (this is a smooth manifold by the properness of the $\Gamma$-action \textcolor{red}{cita y mostrar que la accion si es propia}) with class map $\widetilde{\pi}:M\times_{\Gamma/H}\Gamma\to \widetilde{M}_{\Gamma}$. We have that $\widetilde{M}_{\Gamma}$ is an $H$-space with action $$\overline{(m,\gamma)}\cdot h=\overline{(m,h^{-1}\gamma)}.$$
+where for $(m,\gamma)\in M\rtimes \Gamma\rightrightarrows M$, the structre maps are defined by $$s((m,\gamma))=m\gamma\ \ \ \text{and}\ \ \ t((m,\gamma))=m,$$ i.e., $s$ is given by the action and $t$ is given by first projection. Also, we have that $$M\times_{\Gamma/H}\Gamma:=\{(m,\gamma)\in M \times \Gamma: \pi_{M}(m)=[\gamma]\}$$ with $\Gamma$-action given by $(m,\gamma)\cdot \gamma'= (m \cdot \gamma',\gamma \gamma')$ (this is well defined since $\pi_{M}$ is $\Gamma$-equivariant and $\Gamma/H$ is understood as right cosets) and $$\widetilde{M}_{\Gamma}:= (M\times_{\Gamma/H}\Gamma)/\Gamma$$ is the space of $\Gamma$-orbits (this is a smooth manifold by the properness of the $\Gamma$-action \textcolor{red}{cita y mostrar que la accion si es propia}) with class map $\widetilde{\pi}:M\times_{\Gamma/H}\Gamma\to \widetilde{M}_{\Gamma}$. We have that $\widetilde{M}_{\Gamma}$ is an $H$-space with action $$\overline{(m,\gamma)}\cdot h=\overline{(m,h^{-1}\gamma)}.$$
 
 \vspace{0.3cm}
 
 \noindent In this generalized morphism there are the following \textit{free} and \textit{proper} actions over $M\times_{\Gamma/H}\Gamma$,
 \begin{itemize}
-\item The left action of $M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma)$ is defined, for $(m,\alpha)\in M\times_{\Gamma/H}\Gamma$ and $\gamma\in \Gamma$, by $$(m\gamma^{-1},(\pi_{M}(m\gamma^{-1}),\gamma))\cdot(m,\alpha):=(m\gamma^{-1},\alpha\gamma^{-1})$$
+\item The left action of $M\rtimes \Gamma$ is defined, for $(m,\alpha)\in M\times_{\Gamma/H}\Gamma$ and $\gamma\in \Gamma$, by $$(m\gamma,\gamma^{-1})\cdot(m,\alpha):=(m\gamma,\alpha\gamma)$$
 with anchor given by the first projection $a_{L}=\pi_{1}:M\times_{\Gamma/H}\Gamma\to M$. 
 
-This action is free because $(m\gamma^{-1},\alpha\gamma^{-1})=(m,\alpha)$  imply that $\alpha\gamma^{-1}=\alpha$, then $\gamma=e$, which means that the unique invariant action product over $(m,\alpha)$ is by $u(m,\alpha)=(m,(\pi_{M}(m),e))$. It is also a proper action because the map 
+This action is free because $(m\gamma,\alpha\gamma)=(m,\alpha)$  imply that $\alpha\gamma=\alpha$, then $\gamma=e$, which means that the unique invariant action product over $(m,\alpha)$ is by $u(m,\alpha)=(m,e)$. It is also a proper action because the map 
 \begin{align*}
-\phi:(M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma))\ _{s}\times_{a_{L}}(M\times_{\gamma/H}\Gamma)\to (M\times_{\gamma/H}\Gamma)^{2}
+\phi:(M\rtimes \Gamma)\ _{s}\times_{a_{L}}(M\times_{\Gamma/H}\Gamma)\to (M\times_{\Gamma/H}\Gamma)^{2}
 \end{align*}
-with $\phi=$ is a continuous inyective map \textcolor{red}{argumento aun flojo porque luego planeabamos construir una inversa sin caracterizar bien la imagen de $\phi$}
+with $\phi((m\gamma,\gamma^{-1}),(m,\alpha))=((m\gamma,\alpha\gamma),(m,\alpha))$ is a continuous proper map: If $K_{1}\times K_{2}\subset 
+(M\times_{\Gamma/H}\Gamma)^{2}$ with $K_{i}$ compact of $(M\times_{\Gamma/H}\Gamma)$ for $i=1,2$, we have that $\phi^{-1}(K_{1}\times K_{2})=\psi(K_{1}\times K_{2} \cap Img(\phi))$, where
+\begin{align*}
+\psi:(M\times_{\Gamma/H}\Gamma)^{2}\to (M\rtimes \Gamma)\times (M\times_{\Gamma/H}\Gamma)
+\end{align*}
+is a continuous map defined by
+\begin{align*}
+\psi((m_{1},\alpha_{1}), (m_{2},\alpha_{2}))= ((m_{1},\alpha_{1}^{-1}\alpha_{2}),(m_{2},\alpha_{2})).
+\end{align*}
+Since $\psi\circ \phi = Id_{Dom(\phi)}$ by
+\begin{align*}
+\psi(((m\gamma,\gamma^{-1})\cdot(m,\alpha),(m,\alpha)))&=\psi(((m\gamma,(\alpha\gamma)^{-1}\alpha),(m,\alpha)))\\&=((m\gamma,\gamma^{-1}),(m,\alpha)
+\end{align*}
+we get that $\phi^{-1}(K_{1}\times K_{2})$ is the image of the compact $K_{1}\times K_{2}\cap Img(\phi)$ of $Img(\phi)$, under the continuous map
+\begin{align*}
+\psi|_{Img(\phi)}:Img(\phi)\to (M\rtimes \Gamma) \ _{s}\times_{\pi_{1}}(M\times_{\Gamma/H}\Gamma)
+\end{align*}
+
 \item The right action of $\widetilde{M}_{\Gamma}\rtimes H$, for $(m,\alpha)\in M\times_{\Gamma/H}\Gamma$ and $h\in H$, by $$(m,\alpha)\cdot(\overline{(m,\alpha)}, h):= (m,h^{-1}\alpha)$$ with anchor given by the class map $a_{R}=\widetilde{\pi}:M\times_{\Gamma/H}\Gamma\to \widetilde{M}_{\Gamma}$.\textcolor{red}{free and proper}
 \end{itemize}
 These both actions over $M\times_{\Gamma/H}\Gamma$ commute:
