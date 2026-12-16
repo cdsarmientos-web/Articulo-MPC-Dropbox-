@@ -3439,38 +3439,40 @@ we get that $\phi^{-1}(K_{1}\times K_{2})$ is the image of the compact $K_{1}\ti
 \psi|_{Img(\phi)}:Img(\phi)\to (M\rtimes \Gamma) \ _{s}\times_{\pi_{1}}(M\times_{\Gamma/H}\Gamma)
 \end{align*}
 
-\item The right action of $\widetilde{M}_{\Gamma}\rtimes H$, for $(m,\alpha)\in M\times_{\Gamma/H}\Gamma$ and $h\in H$, by $$(m,\alpha)\cdot(\overline{(m,\alpha)}, h):= (m,h^{-1}\alpha)$$ with anchor given by the class map $a_{R}=\widetilde{\pi}:M\times_{\Gamma/H}\Gamma\to \widetilde{M}_{\Gamma}$.\textcolor{red}{free and proper}
+\item The right action of $\widetilde{M}_{\Gamma}\rtimes H$, for $(m,\alpha)\in M\times_{\Gamma/H}\Gamma$ and $h\in H$, by $$(m,\alpha)\cdot(\overline{(m,\alpha)}, h):= (m,h^{-1}\alpha)$$ with anchor given by the class map $a_{R}=\widetilde{\pi}:M\times_{\Gamma/H}\Gamma\to \widetilde{M}_{\Gamma}$. This action is free because $h^{-1}\alpha=\alpha$ implies that $h=e\in H$; it is proper by an analogous argument of the propernes of the left action, but this time we consider the map
+\begin{align*}
+\psi:(M\times_{\Gamma/H}\Gamma)^{2}\to (M\times_{\Gamma/H}\Gamma)\times (\widetilde{M_{\Gamma}}\times \Gamma)
+\end{align*} 
+defined by $\psi((m_{1},\alpha_{1}),(m_{2},\alpha_{2}))=((m_{1},\alpha_{1}),(\overline{(m_{1},\alpha_{1})},\alpha_{1}\alpha_{2}^{-1}))$. We get that $\psi\circ \phi=Id_{(M\times_{\Gamma/H}\Gamma)\ _{\tilde{\pi}}\times_{\pi_{1}} (\widetilde{M_{\Gamma}}\rtimes H)}$, and with this, for any compact of the form $K_{1}\times K_{2}\subset (M\times_{\Gamma/H}\Gamma)^{2}$, we get that $\phi^{-1}(K_{1}\times K_{2})=\psi_{Dom(\phi)}(K_{1}\times K_{2}\cap Img(\phi))$ is a compact set of $(M\times_{\Gamma/H}\Gamma)\ _{\tilde{\pi}}\times_{\pi_{1}} (\widetilde{M_{\Gamma}}\rtimes H)$.
 \end{itemize}
 These both actions over $M\times_{\Gamma/H}\Gamma$ commute:
 \begin{align*}
-&[(m\gamma^{-1},(\pi_{M}(m\gamma^{-1}),\gamma))\cdot(m,\alpha)]\cdot (\overline{(m,\alpha)},h)\\&= (m\gamma^{-1},\alpha\gamma^{-1})\cdot (\overline{(m,\alpha)},h)\\
-&= (m\gamma^{-1},h^{-1}\alpha\gamma^{-1})\\
-&=(m\gamma^{-1},(\pi_{M}(m\gamma^{-1}),\gamma))\cdot (m,h^{-1}\alpha)\\
-&=(m\gamma^{-1},(\pi_{M}(m\gamma^{-1}),\gamma))\cdot[(m,\alpha)\cdot (\overline{(m,\alpha)},h)]
+&[(m\gamma,\gamma^{-1})\cdot(m,\alpha)]\cdot (\overline{(m,\alpha)},h)\\&= (m\gamma,\alpha\gamma)\cdot (\overline{(m,\alpha)},h)\\
+&= (m\gamma,h^{-1}\alpha\gamma)\\
+&=(m\gamma,\gamma^{-1})\cdot (m,h^{-1}\alpha)\\
+&=(m\gamma,\gamma^{-1})\cdot[(m,\alpha)\cdot (\overline{(m,\alpha)},h)]
 \end{align*}
 \begin{itemize}
 
-\item The orbits of $M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma)$ in $M\times_{\Gamma/H}\Gamma$ are homeomorphic to $\widetilde{M}_{\Gamma}$: the homeomorphism is defined by
+\item The orbits of $M\rtimes \Gamma$ in $M\times_{\Gamma/H}\Gamma$ are homeomorphic to $\widetilde{M}_{\Gamma}$: the homeomorphism is defined by
 \begin{align*}
-\phi:(M\times_{\Gamma/H}\Gamma)/(M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma))\to \widetilde{M}_{\Gamma}:[(m,\gamma)]\mapsto \overline{(m,\gamma)}
+\phi:(M\times_{\Gamma/H}\Gamma)/(M\rtimes \Gamma)\to \widetilde{M}_{\Gamma}:[(m,\alpha)]\mapsto \overline{(m,\alpha)}
 \end{align*}
 where it is well defined because
 \begin{align*}
-\phi([(m,\gamma)])=\overline{(m,\gamma)}&=\overline{(m\alpha^{-1},\gamma\alpha^{-1})}=\phi([(m\alpha^{-1},\gamma\alpha^{-1})])\\&=\phi([(m\alpha^{-1},(\pi_{M}(m\alpha^{-1}),\alpha))\cdot(m,\gamma)]),
+\phi([(m,\alpha)])=\overline{(m,\alpha)}&=\overline{((m\gamma,\alpha\gamma))}=\phi([(m\gamma,\alpha\gamma)])\\&=\phi([(m\gamma,\gamma^{-1})\cdot(m,\alpha)]),
 \end{align*}
-it is injective because $\overline{(m,\gamma)}=\overline{(m',\gamma')}$ imply that $$(m,\gamma)=(m'\alpha,\gamma'\alpha)=(m\alpha,(\pi_{M}(m'\alpha),\alpha^{-1}))\cdot(m',\gamma'),$$
-that is $[(m,\gamma)]=[(m',\gamma')]$; and it is surjective by for any $\overline{(m,\gamma)}\in \widetilde{M}_{\Gamma}$, $(m,\gamma)\in M\times_{\Gamma/H} \Gamma$, then $\phi([(m,\gamma)])=\overline{(m,\gamma)}$. \textcolor{red}{Continuidad}
+it is injective because $\overline{(m,\alpha)}=\overline{(m',\alpha')}$ means that $$(m,\alpha)=(m'\gamma,\alpha'\gamma)=(m'\gamma,\gamma^{-1})\cdot(m',\alpha'),$$
+that is $[(m,\alpha)]=[(m',\alpha')]$; and it is surjective by for any $\overline{(m,\alpha)}\in \widetilde{M}_{\Gamma}$, we have that $(m,\alpha)\in M\times_{\Gamma/H} \Gamma$, then $\phi([(m,\alpha)])=\overline{(m,\alpha)}$. \textcolor{red}{Continuidad}
 \item The orbit space of $\widetilde{M}_{\Gamma}\rtimes H$ over $M\times_{\Gamma/H}\Gamma$ is homeomorphic to $M$: Consider the map 
 \begin{align*}
-\phi:(M\times_{\Gamma/H}\Gamma)/(\widetilde{M}_{\Gamma}\rtimes H)\to M:[(m,\gamma)]\mapsto m,
+\phi:(M\times_{\Gamma/H}\Gamma)/(\widetilde{M}_{\Gamma}\rtimes H)\to M:[(m,\alpha)]\mapsto m,
 \end{align*}
-where this map is straightforward well defined and surjective, and it is injective because if $[(m,\gamma)],[(m',\gamma')]\in (M\times_{\Gamma/H}\Gamma)/(\widetilde{M}_{\Gamma}\rtimes H)$ such that $$\phi([(m,\gamma)])=m=m'=\phi([(m',\gamma')]),$$
-and since $[\gamma]=\pi_{M}(m)=\pi_{M}(m')=[\gamma']$, i.e., $\gamma=h\gamma'$ for some $h\in H$, then $$(m,\gamma)=(m',h\gamma')=(m',\gamma')\cdot(\overline{(m',\gamma')},h^{-1}),$$
-which imply $[(m,\gamma)]=[(m',\gamma')]$.\textcolor{red}{Continuidad}
+where this map is straightforward well defined and surjective, and it is injective because if $[(m,\alpha)],[(m',\alpha')]\in (M\times_{\Gamma/H}\Gamma)/(\widetilde{M}_{\Gamma}\rtimes H)$ such that $$\phi([(m,\alpha)])=m=m'=\phi([(m',\alpha')]),$$
+since $[\alpha]=\pi_{M}(m)=\pi_{M}(m')=[\alpha']$, there exist some $h\in H$ such that $\alpha=h\alpha'$, and then $$(m,\alpha)=(m',h\alpha')=(m',\alpha')\cdot(\overline{(m',\alpha')},h^{-1}),$$
+which imply $[(m,\alpha)]=[(m',\alpha')]$.\textcolor{red}{Continuidad}
 
 \item The anchor maps are open \textcolor{red}{Falta}
-
-\item There is a groupoid isomorphism between  $M\rtimes \Gamma \rightrightarrows M$ and $M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma)\rightrightarrows M$, by $$\psi: M\rtimes \Gamma \to M\times_{\Gamma/H}(\Gamma/H\rtimes \Gamma):(m,\gamma)\mapsto(m,(\pi_{M}(m),\gamma))$$
 
 \item This stablish a map $\varphi_{\Gamma}^{H}:K^{*}_{\Gamma}(M)\cong K^{*}(M\rtimes \Gamma)\to K^{*}(\widetilde{M}_{\Gamma}\rtimes H)\cong K^{*}_{H}(\widetilde{M}_{\Gamma})$ \textcolor{red}{Bajo afirmacion de amenabilidad (buscar referencia)}. For $f:M\to M'$ a $\Gamma$-equivariant map we get
 % https://q.uiver.app/#q=WzAsNCxbMCwwLCJLXnsqfV97XFxHYW1tYX0oTSkiXSxbMSwwLCJLXnsqfV97XFxHYW1tYX0oXFx0aWxkZXtNfV97XFxHYW1tYX0pIl0sWzEsMSwiS157Kn1fe1xcR2FtbWF9KFxcdGlsZGV7TSd9X3tcXEdhbW1hfSkiXSxbMCwxLCJLXnsqfV97XFxHYW1tYX0oTScpIl0sWzAsMywiZiEiLDJdLFswLDEsIlxcdmFycGhpX3tNfSJdLFsxLDIsIlxcdGlsZGV7Zn0hIl0sWzMsMiwiXFx2YXJwaGlfe00nfSIsMl1d
