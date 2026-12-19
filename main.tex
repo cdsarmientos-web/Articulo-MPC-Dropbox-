@@ -3485,9 +3485,142 @@ which imply $[(m,\alpha)]=[(m',\alpha')]$.\textcolor{red}{Continuidad}
 	\arrow["{\varphi_{M'}}"', from=2-1, to=2-2]
 \end{tikzcd}\]
 
+
+This is obtained using the following correspondences:
+% https://q.uiver.app/#q=WzAsNSxbMCwwLCIoTV57Mn1cXHRpbWVzIE0nKVxccnRpbWVzIFxcR2FtbWEiXSxbMCwxLCJNXFx0aW1lcyBNJyJdLFsxLDEsIk1cXHRpbWVzIE0nXFx0aW1lcyBcXEdhbW1hIl0sWzIsMCwiTSdcXHJ0aW1lcyBcXEdhbW1hIl0sWzIsMSwiTSciXSxbMCwxLCIoXFxwaV97Mn1cXHRpbWVzIFxccGlfezN9KVxccnRpbWVzIFxccGlfezR9IiwwLHsib2Zmc2V0IjotM31dLFswLDEsIlxccGlfezF9XFx0aW1lcyBcXHBpX3szfSIsMix7Im9mZnNldCI6M31dLFsyLDEsIlxccGlfezF9XFx0aW1lcyBcXHBpX3syfSJdLFszLDQsIlxccnRpbWVzIiwwLHsib2Zmc2V0IjotM31dLFsyLDQsIlxccGlfezJ9XFxydGltZXMgXFxwaV97M30iLDJdLFszLDQsIlxccGlfezF9IiwyLHsib2Zmc2V0IjozfV0sWzAsMiwiQWNfe0x9IiwxLHsiY3VydmUiOi0zfV0sWzMsMiwiQWNfe1J9IiwxLHsiY3VydmUiOjN9XV0=
+\[\begin{tikzcd}
+	{(M^{2}\times M')\rtimes \Gamma} && {M'\rtimes \Gamma} \\
+	{M\times M'} & {M\times M'\times \Gamma} & {M'}
+	\arrow["{(\pi_{2}\times \pi_{3})\rtimes \pi_{4}}", shift left=3, from=1-1, to=2-1]
+	\arrow["{\pi_{1}\times \pi_{3}}"', shift right=3, from=1-1, to=2-1]
+	\arrow["{Ac_{L}}"{description}, curve={height=-18pt}, from=1-1, to=2-2]
+	\arrow["{Ac_{R}}"{description}, curve={height=18pt}, from=1-3, to=2-2]
+	\arrow["\rtimes", shift left=3, from=1-3, to=2-3]
+	\arrow["{\pi_{1}}"', shift right=3, from=1-3, to=2-3]
+	\arrow["{\pi_{1}\times \pi_{2}}", from=2-2, to=2-1]
+	\arrow["{\pi_{2}\rtimes \pi_{3}}"', from=2-2, to=2-3]
+\end{tikzcd}\]
+\begin{itemize}
+\item $Ac_{L}: (a,b\gamma^{-1},m'\gamma^{-1},\gamma)\cdot (b,m',\alpha):=(a,m'\gamma^{-1},\gamma\alpha),$
+\item $Ac_{L}: (b,m',\alpha)\cdot (m'\alpha,\gamma):=(b,m',\alpha\gamma)$.
+\end{itemize}
+Since this actions commute, are free and proper and have open anchor maps, $M\times M'\times \Gamma$ describe an equivalence of groupoids and an isomorphism $Mor:K_{\Gamma}^{*}(M^{2}\times M')\to K_{\Gamma}^{*}(M')$.
+  
+  
+Now, consider the opposite correspondence of the previous correspondence
+% https://q.uiver.app/#q=WzAsNSxbMiwwLCIoXFx3aWRldGlsZGV7TV57Mn1fe1xcR2FtbWF9fVxcdGltZXMgXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSlcXHJ0aW1lcyBIIl0sWzIsMSwiXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XFx0aW1lcyBcXHdpZGV0aWxkZXtNJ197XFxHYW1tYX19Il0sWzEsMSwiKFxcd2lkZXRpbGRle01fe1xcR2FtbWF9fVxcdGltZXMgXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fVxcdGltZXMgSClee29wfSJdLFswLDAsIlxcd2lkZXRpbGRle00nX3tcXEdhbW1hfX1cXHJ0aW1lcyBIIl0sWzAsMSwiXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSJdLFswLDEsIihcXHBpX3syfVxcdGltZXMgXFxwaV97M30pXFxydGltZXMgXFxwaV97NH0iLDAseyJvZmZzZXQiOi0zfV0sWzAsMSwiXFxwaV97MX1cXHRpbWVzIFxccGlfezN9IiwyLHsib2Zmc2V0IjozfV0sWzIsMSwiXFxwaV97MX1cXHRpbWVzIFxccGlfezJ9IiwyXSxbMyw0LCJcXHJ0aW1lcyIsMCx7Im9mZnNldCI6LTN9XSxbMiw0LCJcXHBpX3syfVxccnRpbWVzIFxccGlfezN9Il0sWzMsNCwiXFxwaV97MX0iLDIseyJvZmZzZXQiOjN9XSxbMCwyLCJBY197Un1ee29wfSIsMSx7ImN1cnZlIjozfV0sWzMsMiwiQWNfe0x9XntvcH0iLDEseyJjdXJ2ZSI6LTJ9XV0=
+\[\begin{tikzcd}
+	{\widetilde{M'_{\Gamma}}\rtimes H} && {(\widetilde{M^{2}_{\Gamma}}\times \widetilde{M'_{\Gamma}})\rtimes H} \\
+	{\widetilde{M'_{\Gamma}}} & {(\widetilde{M_{\Gamma}}\times \widetilde{M'_{\Gamma}}\times H)^{op}} & {\widetilde{M_{\Gamma}}\times \widetilde{M'_{\Gamma}}}
+	\arrow["\rtimes", shift left=3, from=1-1, to=2-1]
+	\arrow["{\pi_{1}}"', shift right=3, from=1-1, to=2-1]
+	\arrow["{Ac_{L}^{op}}"{description}, curve={height=-12pt}, from=1-1, to=2-2]
+	\arrow["{Ac_{R}^{op}}"{description}, curve={height=18pt}, from=1-3, to=2-2]
+	\arrow["{(\pi_{2}\times \pi_{3})\rtimes \pi_{4}}", shift left=3, from=1-3, to=2-3]
+	\arrow["{\pi_{1}\times \pi_{3}}"', shift right=3, from=1-3, to=2-3]
+	\arrow["{\pi_{2}\rtimes \pi_{3}}", from=2-2, to=2-1]
+	\arrow["{\pi_{1}\times \pi_{2}}"', from=2-2, to=2-3]
+\end{tikzcd}\]   
+\begin{itemize}
+\item $Ac_{L}^{op}: (m'\alpha\gamma^{-1})\cdot (a,m',\alpha):= (a,m',\alpha\gamma^{-1});$ 
+\item $Ac_{R}^{op}: (a,m',\alpha)\cdot (a,b,m',\beta):= (b\beta, m'\beta, \beta^{-1}\alpha),$
+\end{itemize}   
+which determines an equivalence too and a $K$-map $$Mor^{-1}:K_{H}^{*}(\widetilde{M_{\Gamma}'})\to K_{H}^{*}(\widetilde{M_{\Gamma}}^{2}\times \widetilde{M_{\Gamma}'})$$
+
+We obtain the commutative diagram 
+% https://q.uiver.app/#q=WzAsNCxbMSwwLCJLX3tIfV57Kn0oXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XnsyfVxcdGltZXMgXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSkiXSxbMCwwLCJLX3tIfV57Kn0oTV57Mn1cXHRpbWVzIE0nKSJdLFswLDEsIktfe0h9XnsqfShNJykiXSxbMSwxLCJLX3tIfV57Kn0oXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSkiXSxbMSwyLCJNb3IiLDJdLFsyLDMsIlxcdmFycGhpX3tNJ30iLDJdLFswLDMsIk1vciJdLFsxLDAsIkMiXV0=
+\[\begin{tikzcd}
+	{K_{H}^{*}(M^{2}\times M')} & {K_{H}^{*}(\widetilde{M_{\Gamma}}^{2}\times \widetilde{M'_{\Gamma}})} \\
+	{K_{H}^{*}(M')} & {K_{H}^{*}(\widetilde{M'_{\Gamma}})}
+	\arrow["C", from=1-1, to=1-2]
+	\arrow["Mor"', from=1-1, to=2-1]
+	\arrow["Mor", from=1-2, to=2-2]
+	\arrow["{\varphi_{M'}}"', from=2-1, to=2-2]
+\end{tikzcd}\]
+where the map $C$ is obtained by composing the correspondences
+\begin{align*}
+(M\times M'\times \Gamma)\circ M'\times_{\Gamma/H}\Gamma \circ(\widetilde{M_{\Gamma}}\times \widetilde{M'_{\Gamma}}\times H)^{op}
+\end{align*} 
+with space 
+\begin{align*}
+\left[\left[(M\times M')\ _{\pi_{2}}\times_{\pi_{1}}(M'\times_{\Gamma/H}\Gamma)\right]_{M'\rtimes \Gamma}\ _{\widetilde{\pi'}\circ\pi_{2}}\times_{\pi_{2}\rtimes\pi_{3}}(\widetilde{M_{\Gamma}}\times \widetilde{M'_{\Gamma}}\times H)^{op}\right]_{\widetilde{M'_{\Gamma}}\rtimes H}
+\end{align*}  
+where $[X\times_{\mathcal{G}}Y]_{\mathcal{G}}$ denotes the orbit space of the antidiagonal action of $\mathcal{G}$ over $X\times_{\mathcal{G}}Y$. This correspondence can be restricted to a correspondence of the transformation groupoids of $M$ and $\widetilde{M_{\Gamma}}$,
+
+
+% https://q.uiver.app/#q=WzAsMTAsWzQsMSwiXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XFx0aW1lcyBcXHdpZGV0aWxkZXtNJ197XFxHYW1tYX19Il0sWzEsMCwiTVxccnRpbWVzIFxcR2FtbWEiXSxbMSwxLCJNIl0sWzQsMCwiKFxcd2lkZXRpbGRle01eezJ9X3tcXEdhbW1hfX1cXHRpbWVzIFxcd2lkZXRpbGRle00nX3tcXEdhbW1hfX0pXFxydGltZXMgSCJdLFswLDAsIihNXnsyfVxcdGltZXMgTScpXFxydGltZXMgXFxHYW1tYSJdLFswLDEsIk1cXHRpbWVzIE0nIl0sWzMsMCwiXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XFxydGltZXMgSCJdLFszLDEsIlxcd2lkZXRpbGRle01fe1xcR2FtbWF9fSJdLFsyLDIsIkMiXSxbMiwxLCJNXFx0aW1lc197XFxHYW1tYS9IfVxcR2FtbWEiXSxbMSwyLCJcXHJ0aW1lcyIsMCx7Im9mZnNldCI6LTN9XSxbMSwyLCJcXHBpX3sxfSIsMix7Im9mZnNldCI6M31dLFszLDAsIiIsMCx7Im9mZnNldCI6LTN9XSxbMywwLCIiLDIseyJvZmZzZXQiOjN9XSxbNCw1LCIiLDAseyJvZmZzZXQiOi0zfV0sWzQsNSwiIiwxLHsib2Zmc2V0IjozfV0sWzIsNSwiSWRfe019XFx0aW1lcyBmIiwyXSxbMSw0LCJcXERlbHRhX3tNfVxcdGltZXMgZlxcdGltZXMgSWRfe1xcR2FtbWF9IiwyLHsib2Zmc2V0IjoxfV0sWzYsNywiIiwwLHsib2Zmc2V0IjotM31dLFs2LDcsIiIsMSx7Im9mZnNldCI6M31dLFs3LDAsIklkX3tcXHdpZGV0aWxkZXtNX3tcXEdhbW1hfX19XFx0aW1lcyBcXHdpZGV0aWxkZXtmfSJdLFs2LDNdLFs5LDIsIlxccGlfezF9IiwyXSxbOCw1XSxbOCwwXSxbOSw3LCJcXHdpZGV0aWxkZXtcXHBpfSJdLFs5LDhdXQ==
+\[\begin{tikzcd}
+	{(M^{2}\times M')\rtimes \Gamma} & {M\rtimes \Gamma} && {\widetilde{M_{\Gamma}}\rtimes H} & {(\widetilde{M^{2}_{\Gamma}}\times \widetilde{M'_{\Gamma}})\rtimes H} \\
+	{M\times M'} & M & {M\times_{\Gamma/H}\Gamma} & {\widetilde{M_{\Gamma}}} & {\widetilde{M_{\Gamma}}\times \widetilde{M'_{\Gamma}}} \\
+	&& C
+	\arrow[shift left=3, from=1-1, to=2-1]
+	\arrow[shift right=3, from=1-1, to=2-1]
+	\arrow["{\Delta_{M}\times f\times Id_{\Gamma}}"', shift right, from=1-2, to=1-1]
+	\arrow["\rtimes", shift left=3, from=1-2, to=2-2]
+	\arrow["{\pi_{1}}"', shift right=3, from=1-2, to=2-2]
+	\arrow[from=1-4, to=1-5]
+	\arrow[shift left=3, from=1-4, to=2-4]
+	\arrow[shift right=3, from=1-4, to=2-4]
+	\arrow[shift left=3, from=1-5, to=2-5]
+	\arrow[shift right=3, from=1-5, to=2-5]
+	\arrow["{Id_{M}\times f}"', from=2-2, to=2-1]
+	\arrow["{\pi_{1}}"', from=2-3, to=2-2]
+	\arrow["{\widetilde{\pi}}", from=2-3, to=2-4]
+	\arrow[from=2-3, to=3-3]
+	\arrow["{Id_{\widetilde{M_{\Gamma}}}\times \widetilde{f}}", from=2-4, to=2-5]
+	\arrow[from=3-3, to=2-1]
+	\arrow[from=3-3, to=2-5]
+\end{tikzcd}\]
+
+in such a way that it induce a correspondence between the normal groupoids 
+ % https://q.uiver.app/#q=WzAsNSxbMCwwLCJUTVxcbHRpbWVzIGZeeyp9VE0nIl0sWzAsMSwiZl57Kn1UTSciXSxbMiwwLCJUXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XFxsdGltZXMgXFx3aWRldGlsZGV7Zn1eeyp9VFxcd2lkZXRpbGRle00nX3tcXEdhbW1hfX0iXSxbMiwxLCJcXHdpZGV0aWxkZXtmfV57Kn1UXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSJdLFsxLDEsIkNfe3Jlc30iXSxbMCwxLCIiLDIseyJvZmZzZXQiOi0zfV0sWzAsMSwiIiwxLHsib2Zmc2V0IjozfV0sWzIsMywiIiwyLHsib2Zmc2V0IjotM31dLFsyLDMsIiIsMSx7Im9mZnNldCI6M31dLFs0LDFdLFs0LDNdLFswLDQsIkFjX3tMfV57cmVzfSIsMSx7ImN1cnZlIjotMn1dLFsyLDQsIkFjX3tSfV57cmVzfSIsMSx7ImN1cnZlIjoyfV1d
+\[\begin{tikzcd}
+	{TM\ltimes f^{*}TM'} && {T\widetilde{M_{\Gamma}}\ltimes \widetilde{f}^{*}T\widetilde{M'_{\Gamma}}} \\
+	{f^{*}TM'} & {C_{res}} & {\widetilde{f}^{*}T\widetilde{M'_{\Gamma}}}
+	\arrow[shift left=3, from=1-1, to=2-1]
+	\arrow[shift right=3, from=1-1, to=2-1]
+	\arrow["{Ac_{L}^{res}}"{description}, curve={height=-12pt}, from=1-1, to=2-2]
+	\arrow["{Ac_{R}^{res}}"{description}, curve={height=12pt}, from=1-3, to=2-2]
+	\arrow[shift left=3, from=1-3, to=2-3]
+	\arrow[shift right=3, from=1-3, to=2-3]
+	\arrow[from=2-2, to=2-1]
+	\arrow[from=2-2, to=2-3]
+\end{tikzcd}\]
+
+
 \textcolor{red}{Pendiente demostracion}
 
-
+Getting the commutativity of the diagram
+% https://q.uiver.app/#q=WzAsOCxbMSwyLCJLX3tIfV57Kn0oXFx3aWRldGlsZGV7TV97XFxHYW1tYX19XnsyfVxcdGltZXMgXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSkiXSxbMCwyLCJLX3tcXEdhbW1hfV57Kn0oTV57Mn1cXHRpbWVzIE0nKSJdLFswLDMsIktfe1xcR2FtbWF9XnsqfShNJykiXSxbMSwzLCJLX3tIfV57Kn0oXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSkiXSxbMCwxLCJLX3tcXEdhbW1hfV57Kn0oVE1cXGx0aW1lcyBmXnsqfVRNJykiXSxbMSwxLCJLX3tIfV57Kn0oVFxcd2lkZXRpbGRle01fe1xcR2FtbWF9fVxcbHRpbWVzIFxcd2lkZXRpbGRle2Z9XnsqfVRcXHdpZGV0aWxkZXtNJ197XFxHYW1tYX19KSJdLFswLDAsIktfe1xcR2FtbWF9XnsqfShUTVxcb3BsdXMgZl57Kn1UTScpIl0sWzEsMCwiS197SH1eeyp9KFRcXHdpZGV0aWxkZXtNX3tcXEdhbW1hfX1cXG9wbHVzIFxcd2lkZXRpbGRle2Z9XnsqfVRcXHdpZGV0aWxkZXtNJ197XFxHYW1tYX19KSJdLFsxLDIsIk1vciIsMl0sWzIsMywiXFx2YXJwaGlfe00nfSIsMl0sWzAsMywiTW9yIl0sWzEsMCwiQyJdLFs0LDEsImV2X3swfV57LTF9XFxjaXJjIGV2X3sxfSJdLFs1LDAsImV2X3swfV57LTF9XFxjaXJjIGV2X3sxfSJdLFs0LDUsIkNfe3Jlc30iXSxbNyw1LCJEZWYiXSxbNiw0LCJEZWYiXSxbNiw3XV0=
+\[\begin{tikzcd}
+	{K_{\Gamma}^{*}(TM\oplus f^{*}TM')} & {K_{H}^{*}(T\widetilde{M_{\Gamma}}\oplus \widetilde{f}^{*}T\widetilde{M'_{\Gamma}})} \\
+	{K_{\Gamma}^{*}(TM\ltimes f^{*}TM')} & {K_{H}^{*}(T\widetilde{M_{\Gamma}}\ltimes \widetilde{f}^{*}T\widetilde{M'_{\Gamma}})} \\
+	{K_{\Gamma}^{*}(M^{2}\times M')} & {K_{H}^{*}(\widetilde{M_{\Gamma}}^{2}\times \widetilde{M'_{\Gamma}})} \\
+	{K_{\Gamma}^{*}(M')} & {K_{H}^{*}(\widetilde{M'_{\Gamma}})}
+	\arrow[from=1-1, to=1-2]
+	\arrow["Def", from=1-1, to=2-1]
+	\arrow["Def", from=1-2, to=2-2]
+	\arrow["{C_{res}}", from=2-1, to=2-2]
+	\arrow["{ev_{0}^{-1}\circ ev_{1}}", from=2-1, to=3-1]
+	\arrow["{ev_{0}^{-1}\circ ev_{1}}", from=2-2, to=3-2]
+	\arrow["C", from=3-1, to=3-2]
+	\arrow["Mor"', from=3-1, to=4-1]
+	\arrow["Mor", from=3-2, to=4-2]
+	\arrow["{\varphi_{M'}}"', from=4-1, to=4-2]
+\end{tikzcd}\]
+The rest of the proof comes from the commutativity of the diagram 
+% https://q.uiver.app/#q=WzAsNixbMCwwLCJLX3tcXEdhbW1hfV57Kn0oTScpIl0sWzAsMiwiS197XFxHYW1tYX1eeyp9KFRNXFxvcGx1cyBmXnsqfVRNJykiXSxbMSwyLCJLX3tIfV57Kn0oVFxcd2lkZXRpbGRle01fe1xcR2FtbWF9fVxcb3BsdXMgXFx3aWRldGlsZGV7Zn1eeyp9VFxcd2lkZXRpbGRle00nX3tcXEdhbW1hfX0pIl0sWzEsMCwiS197SH1eeyp9KFxcd2lkZXRpbGRle00nX3tcXEdhbW1hfX0pIl0sWzAsMSwiS197XFxHYW1tYX1eeyp9KFRNXnsqfVxcb3BsdXMgZl57Kn1UTScpIl0sWzEsMSwiS197SH1eeyp9KFRcXHdpZGV0aWxkZXtNX3tcXEdhbW1hfX1eeyp9XFxvcGx1cyBcXHdpZGV0aWxkZXtmfV57Kn1UXFx3aWRldGlsZGV7TSdfe1xcR2FtbWF9fSkiXSxbMSwyXSxbMCwzLCJcXHZhcnBoaV97TSd9IiwyXSxbMCw0LCJUaCJdLFs0LDEsIlxcbWF0aGNhbHtGfSJdLFszLDUsIlRoIiwyXSxbNSwyLCJcXG1hdGhjYWx7Rn0iLDJdXQ==
+\[\begin{tikzcd}
+	{K_{\Gamma}^{*}(M')} & {K_{H}^{*}(\widetilde{M'_{\Gamma}})} \\
+	{K_{\Gamma}^{*}(TM^{*}\oplus f^{*}TM')} & {K_{H}^{*}(T\widetilde{M_{\Gamma}}^{*}\oplus \widetilde{f}^{*}T\widetilde{M'_{\Gamma}})} \\
+	{K_{\Gamma}^{*}(TM\oplus f^{*}TM')} & {K_{H}^{*}(T\widetilde{M_{\Gamma}}\oplus \widetilde{f}^{*}T\widetilde{M'_{\Gamma}})}
+	\arrow["{\varphi_{M'}}"', from=1-1, to=1-2]
+	\arrow["Th", from=1-1, to=2-1]
+	\arrow["Th"', from=1-2, to=2-2]
+	\arrow["{\mathcal{F}}", from=2-1, to=3-1]
+	\arrow["{\mathcal{F}}"', from=2-2, to=3-2]
+	\arrow[from=3-1, to=3-2]
+\end{tikzcd}\]
 
 \item This let us to define $h_{\Gamma}^{H}:K^{pf}_{*}(\Gamma/H;\Gamma)\to K^{pf}_{*}(\{e\};H)$ by $$[M,\emptyset,\pi_{M},x_{M}]\mapsto [\widetilde{M}_{\Gamma},\emptyset,\pi_{\widetilde{M}_{\Gamma}}, \varphi_{\Gamma}^{H}(x_{M})]$$
 This is a well defined map because if $[M,\emptyset,\pi_{M},x_{M}]=[M',\emptyset,\pi_{M'},x_{M'}]$ by a diagram 
