@@ -2534,8 +2534,78 @@ whose operation is given by addition in first component, to the groupoid (\ref{g
 \begin{align}
 \phi_{2}:TM\ltimes (TM\oplus E)\to (TM\oplus TM)\oplus E: (a,b,e)\mapsto (a+b,b,e).
 \end{align}
-
 \end{enumerate}
+
+
+
+
+\begin{thm}
+The following diagram commutes:
+% https://q.uiver.app/#q=WzAsMyxbMCwwLCJLXnsqfShUTVxcb3BsdXMoVE1cXG9wbHVzIEUpKSJdLFswLDEsIkteeyp9KFRNXFxsdGltZXMoVE1cXG9wbHVzIEUpKSJdLFsxLDEsIkteeyp9KChUTVxcb3BsdXMgVE0pXFxvcGx1cyBFKSJdLFswLDEsIkRlZiIsMl0sWzIsMCwiRGVmIiwyXSxbMiwxLCJDb3JyX3tcXHBoaV97Mn19Il1d
+\[\begin{tikzcd}
+	{K^{*}(TM\oplus(TM\oplus E))} & \\
+	{K^{*}(TM\ltimes(TM\oplus E))} & {K^{*}((TM\oplus TM)\oplus E)}
+	\arrow["Def"', from=1-1, to=2-1]
+	\arrow["Def"', from=2-2, to=1-1]
+	\arrow["{Corr_{\phi_{2}}}", from=2-2, to=2-1]
+\end{tikzcd}\]
+\end{thm}
+\begin{proof}
+Considering the embedding $\Delta_{TM}\oplus Id_{E}:TM\oplus E\to (TM\oplus TM)\oplus E$, we can apply the normal functor $\mathcal{N}$ to the groupoid map $\phi_{2}$, where 
+\begin{align*}
+\mathcal{N}((TM\oplus TM)\oplus E,TM\oplus E,\Delta_{TM}\oplus Id_{E})\cong TM\oplus (TM\oplus E)
+\end{align*}
+by the commutative diagram obtained for any $(v,e)\in TM\oplus E$ on the exact sequence 
+\begin{equation}
+\xymatrix{
+0\ar[r]&T_{(v,e)}TM\oplus E \ar[r]& T_{(v,v,e)}(TM\oplus TM)\oplus E\ar[r]& \mathcal{N}(\Delta_{TM}\oplus Id_{E})\ar[r]&0
+}
+\end{equation}
+using the identification by pullbacks $T(TM\oplus E)=TM\oplus TM\oplus E$, if $\rho_{TM\oplus E}(v,e)=x\in M$ we get the commutative diagram
+% https://q.uiver.app/#q=WzAsNixbMCwxLCJUX3t4fU1cXG9wbHVzIFRfe3h9TVxcb3BsdXMgRV97eH0iXSxbMCwwLCJUX3sodixlKX1UTVxcb3BsdXMgRSJdLFsxLDAsIlRfeyh2LHYsZSl9KFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUiXSxbMSwxLCJUX3t4fU1cXG9wbHVzIFRfe3h9TVxcb3BsdXMgVF97eH1NXFxvcGx1cyBFX3t4fSJdLFsyLDEsIlRfe3h9TSJdLFsyLDAsIlxcbWF0aGNhbHtOfShcXERlbHRhX3tUTX1cXG9wbHVzIElkX3tFfSlfeyh2LHYsZSl9Il0sWzAsM10sWzMsNCwiXFxwaV97Mn0tXFxwaV97M30iXSxbMSwyLCJkKFxcRGVsdGFfe1RNfVxcb3BsdXMgSWRfe0V9KSJdLFsxLDAsIklkIiwyXSxbMiwzLCJJZCIsMl0sWzIsNSwiXFxwaSJdLFs1LDQsIiIsMSx7InN0eWxlIjp7InRhaWwiOnsibmFtZSI6Im1vbm8ifSwiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV1d
+\[\begin{tikzcd}
+	{T_{(v,e)}TM\oplus E} & {T_{(v,v,e)}(TM\oplus TM)\oplus E} & {\mathcal{N}(\Delta_{TM}\oplus Id_{E})_{(v,v,e)}} \\
+	{T_{x}M\oplus T_{x}M\oplus E_{x}} & {T_{x}M\oplus T_{x}M\oplus T_{x}M\oplus E_{x}} & {T_{x}M}
+	\arrow["{d(\Delta_{TM}\oplus Id_{E})}", from=1-1, to=1-2]
+	\arrow["Id"', from=1-1, to=2-1]
+	\arrow["\pi", from=1-2, to=1-3]
+	\arrow["Id"', from=1-2, to=2-2]
+	\arrow[tail, two heads, from=1-3, to=2-3]
+	\arrow[from=2-1, to=2-2]
+	\arrow["{\pi_{2}-\pi_{3}}", from=2-2, to=2-3]
+\end{tikzcd}\]
+We get that $\mathcal{N}(\pi_{1}\oplus\pi_{3})=\mathcal{N}(\pi_{2}\oplus\pi_{3})=\pi_{2}\oplus \pi_{3}$, since the codomain is the trivial normal bundle $\mathcal{N}(TM\oplus E,TM\oplus E, Id)\cong TM\oplus E$. By the commutative square 
+% https://q.uiver.app/#q=WzAsNCxbMCwwLCJUX3soMCx2LGUpfVRNXFxsdGltZXMgKFRNXFxvcGx1cyBFKSJdLFswLDEsIlRfeyh2LHYsZSl9KFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUiXSxbMSwxLCJUX3t4fU0iXSxbMSwwLCJUX3t4fU0iXSxbMSwyLCJcXHBpX3syfS1cXHBpX3szfSIsMl0sWzAsMSwiXFxwaV97MX1cXG9wbHVzIChcXHBpX3syfStcXHBpX3szfSlcXG9wbHVzIFxccGlfezR9IiwyXSxbMCwzLCJcXHBpX3syfSJdLFszLDIsIklkIl1d
+\[\begin{tikzcd}
+	{T_{(0,v,e)}TM\ltimes (TM\oplus E)} & {T_{x}M} \\
+	{T_{(v,v,e)}(TM\oplus TM)\oplus E} & {T_{x}M}
+	\arrow["{\pi_{2}}", from=1-1, to=1-2]
+	\arrow["{\pi_{1}\oplus (\pi_{2}+\pi_{3})\oplus \pi_{4}}"', from=1-1, to=2-1]
+	\arrow["Id", from=1-2, to=2-2]
+	\arrow["{\pi_{2}-\pi_{3}}"', from=2-1, to=2-2]
+\end{tikzcd}\]
+we get the identity map coincides with the map 
+\begin{align*}
+\mathcal{N}(\phi_{2}):\mathcal{N}(0\oplus Id_{TM\oplus E})\to \mathcal{N}(\Delta_{M}\oplus Id_{E}).
+\end{align*}
+Therefore, we conclude the desired diagram by the commutative square from the normal cone deformation 
+% https://q.uiver.app/#q=WzAsNCxbMCwwLCJ7S157Kn0oXFxtYXRoY2Fse059KDBcXG9wbHVzIElkX3tUTVxcb3BsdXMgRX0pKX0gIl0sWzAsMSwiIFx0e0teeyp9KFRNXFxsdGltZXMoVE1cXG9wbHVzIEUpKX0gXHQiXSxbMSwxLCJ7S157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpfSAiXSxbMSwwLCJLXnsqfShcXG1hdGhjYWx7Tn0oXFxEZWx0YV97VE19XFxvcGx1cyBJZF97RX0pICkiXSxbMCwxLCJldl97MX1cXGNpcmMgZXZfezB9XnstMX0iLDJdLFszLDIsImV2X3sxfVxcY2lyYyBldl97MH1eey0xfSJdLFszLDAsIkNvcnJfe1xcbWF0aGNhbHtOfShcXHBoaV97KDIpfSl9IiwyXSxbMiwxLCJDb3JyX3tcXHBoaV97KDIpfX0iXV0=
+\[\begin{tikzcd}
+	{{K^{*}(\mathcal{N}(0\oplus Id_{TM\oplus E}))} } & {K^{*}(\mathcal{N}(\Delta_{TM}\oplus Id_{E}) )} \\
+	{ 	{K^{*}(TM\ltimes(TM\oplus E))} 	} & {{K^{*}((TM\oplus TM)\oplus E)} }
+	\arrow["{ev_{1}\circ ev_{0}^{-1}}"', from=1-1, to=2-1]
+	\arrow["{Corr_{\mathcal{N}(\phi_{(2)})}}"', from=1-2, to=1-1]
+	\arrow["{ev_{1}\circ ev_{0}^{-1}}", from=1-2, to=2-2]
+	\arrow["{Corr_{\phi_{(2)}}}", from=2-2, to=2-1]
+\end{tikzcd}\]
+
+
+
+
+\end{proof}
+
+
+
 \begin{thm}\label{Theorem section zero 1}
 The deformation to the normal cone determines a commutative diagram
 % https://q.uiver.app/#q=WzAsOCxbMCwzLCJLXnsqfShUTVxcbHRpbWVzIChUTVxcb3BsdXMgRSkpIl0sWzEsMywiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzEsMiwiS157Kn0oKFRNXFxvcGx1cyBUTSlcXG9wbHVzIEUpIl0sWzAsMiwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzAsMSwiS157Kn0oVE1cXG9wbHVzIChUTVxcb3BsdXMgRSkpIl0sWzAsMCwiS157Kn0oVE1eeyp9XFxvcGx1cyAoVE1cXG9wbHVzIEUpKSJdLFsxLDAsIkteeyp9KE0pIl0sWzEsMSwiS157Kn0oRSkiXSxbMSwwLCJDb3JyX3tcXHBoaV97Mn19Il0sWzMsMCwiSW5kIiwyXSxbMiwxLCJJZCJdLFs0LDMsIkRlZiIsMl0sWzUsNCwiXFxtYXRoY2Fse0Z9IiwyXSxbNiw1LCJUaF97VE1eeyp9XFxvcGx1cyAoVE1cXG9wbHVzIEUpfSIsMl0sWzYsNywiVGhfe0V9Il0sWzcsMiwiTW9yaXRhIl1d
