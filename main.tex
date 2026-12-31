@@ -2455,7 +2455,7 @@ With these actions we have that both generalized morphisms are invertible by
 where $K^*(s)$ are the inverse of the respective Thom isomorphism, we claim that the both shapes, the right trapezium commutes as inclusions of the groupoid $M\rightrightarrows M$ in each morphism, and the triangle commutes because the Hilsum-Skandalis morphism commutes (as an identity) in the inclusion groupoid of $M\rightrightarrows M$ by the zero sections. \textcolor{red}{Tenemos las cuentas, incluirlas}.
 \end{enumerate}
 
-\subsubsection{Extending by zero interpretation}
+\subsubsection{Extending by zero interpretation}\label{Extension por cero}
 If we consider in the previous section an embedding given by the inclusion of an open set $U\subseteq M^{0}$, that is $f=i_{U}^{M^{0}}:U\to M^{0}$ we simplify the previous result, by the fact that $N(M^{0},U,i_{U}^{M^{0}})\cong U$, therefore the Tom isomorphism will be replaced by an identity map. In the deformation of the map $i_{U}^{M^{0}}$ we get
 $$D:=DNC(M^{0},U,i_{U}^{M^{0}})=U\times \{0\}\sqcup M^{0}\times (0,1]=U\times [0,1]\cup M^{0}\times (0,1]$$
 where the last description is an (not disjoint) union of open subsets, and aplying the Mayer-Vietoris sequence 
@@ -2488,7 +2488,7 @@ that $K(ev_0)^{-1}\circ ev_1=K(r)^{-1}\circ ev_1=ext$.
 
 \vspace{0.3cm}
 
-Now, if we consider the open inclusion $i_{U}^{M}:U\to M$, for $U\subseteq M^{0}$ an open set, we get that $i_{U}^{M}!$ is also an extension by zero, by the construction of pushforward to manigolds with boundary   
+Now, if we consider the open inclusion $i_{U}^{M}:U\to M$, for $U\subseteq M^{0}$ an open set, we get that $i_{U}^{M}!$ is also an extension by zero, by the construction of pushforward to manifolds with boundary   
 % https://q.uiver.app/#q=WzAsOCxbMCwwLCJcXG1hdGhzY3J7SH1eKihVKSJdLFswLDEsIlxcbWF0aHNjcntIfV4qKE1eezB9KSJdLFsxLDAsIlxcbWF0aHNjcntIfV4qKEQoVSkpIl0sWzIsMCwiXFxtYXRoc2Nye0h9XiooVSkiXSxbMSwxLCJcXG1hdGhzY3J7SH1eKihEKE0pKSJdLFsyLDEsIlxcbWF0aHNjcntIfV4qKE0pIl0sWzMsMCwiMCJdLFszLDEsIjAiXSxbMCwxLCIoaV97VX1ee019KV8wISIsMl0sWzIsNCwiKGlfe1V9XntNfSlfRCEiXSxbMyw1LCIoaV97VX1ee019KSEiXSxbMSw0LCJpX3tNXnswfX1eRCEiLDJdLFswLDIsImlfe1V9XkQhIl0sWzIsMywiKGlfe1V9XntEfSleKiJdLFs0LDUsIihpX3tNfV57RH0pXioiLDJdLFszLDZdLFs1LDddXQ==
 \[\begin{tikzcd}
 	{\mathscr{H}^*(U)} & {\mathscr{H}^*(D(U))} & {\mathscr{H}^*(U)} & 0 \\
@@ -2931,21 +2931,25 @@ We get the relation
 \end{align*}
 
 \noindent Then we get the following commutative diagram
-% https://q.uiver.app/#q=WzAsNixbMSwwLCJLXnsqKzF9KFxccGFydGlhbCBOIFxcdGltZXMgKDAsMSkpIl0sWzAsMCwiS14qKFxccGFydGlhbCBOKSJdLFsxLDIsIkteeyorMX0oTl57MH0pIl0sWzAsMiwiS14qKFxccGFydGlhbCBOKSJdLFsxLDEsIkteeyorMX0oRE5DKE5eezB9LFxccGFydGlhbCBOLCBsKSkiXSxbMCwxLCJLXiooXFxwYXJ0aWFsIE4gXFx0aW1lcyBbMCwxXSkiXSxbNCwwLCJldl8wIiwyLHsic3R5bGUiOnsidGFpbCI6eyJuYW1lIjoibW9ubyJ9LCJoZWFkIjp7Im5hbWUiOiJlcGkifX19XSxbNCwyLCJldl8xIl0sWzUsMSwiZXZee2h9X3swfSIsMCx7InN0eWxlIjp7InRhaWwiOnsibmFtZSI6Im1vbm8ifSwiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzUsMywiZXZee2h9X3sxfSIsMix7InN0eWxlIjp7InRhaWwiOnsibmFtZSI6Im1vbm8ifSwiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzMsMiwiXFxwYXJ0aWFsIiwyXSxbMSwwLCJUaCJdXQ==
+% https://q.uiver.app/#q=WzAsNixbMSwwLCJLXnsqKzF9KFxccGFydGlhbCBOIFxcdGltZXMgKDAsMSkpIl0sWzAsMCwiS14qKFxccGFydGlhbCBOKSJdLFsxLDIsIkteeyorMX0oTl57MH0pIl0sWzAsMiwiS14qKFxccGFydGlhbCBOKSJdLFsxLDEsIkteeyorMX0oRE5DKE5eezB9LFxccGFydGlhbCBOLCBsKSkiXSxbMCwxLCJLXiooXFxwYXJ0aWFsIE4gXFx0aW1lcyBbMCwxXSkiXSxbNCwwLCJldl8wIiwyLHsic3R5bGUiOnsidGFpbCI6eyJuYW1lIjoibW9ubyJ9LCJoZWFkIjp7Im5hbWUiOiJlcGkifX19XSxbNCwyLCJldl8xIl0sWzUsMSwiZXZee2h9X3swfSIsMCx7InN0eWxlIjp7InRhaWwiOnsibmFtZSI6Im1vbm8ifSwiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzUsMywiZXZee2h9X3sxfSIsMix7InN0eWxlIjp7InRhaWwiOnsibmFtZSI6Im1vbm8ifSwiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzMsMiwiXFxwYXJ0aWFsIiwyXSxbMSwwLCJcXHBhcnRpYWwiXV0=
 \[\begin{tikzcd}
 	{K^*(\partial N)} & {K^{*+1}(\partial N \times (0,1))} \\
 	{K^*(\partial N \times [0,1])} & {K^{*+1}(DNC(N^{0},\partial N, l))} \\
 	{K^*(\partial N)} & {K^{*+1}(N^{0})}
-	\arrow["Th", from=1-1, to=1-2]
+	\arrow["\partial", from=1-1, to=1-2]
 	\arrow["{ev^{h}_{0}}", tail, two heads, from=2-1, to=1-1]
 	\arrow["{ev^{h}_{1}}"', tail, two heads, from=2-1, to=3-1]
 	\arrow["{ev_0}"', tail, two heads, from=2-2, to=1-2]
 	\arrow["{ev_1}", from=2-2, to=3-2]
 	\arrow["\partial"', from=3-1, to=3-2]
 \end{tikzcd}\]
-where $ev^{h}_{0}\circ(ev^{h}_{1})^{-1}=Id$ by homotopy invariance, showing that $$\partial = ev_1\circ ev_{0}^{-1}\circ Th = l!$$
-\textcolor{red}{Falta el argumento de pushforward para encajes como $l$ en este caso}.
+where $ev^{h}_{0}\circ(ev^{h}_{1})^{-1}=Id$ by homotopy invariance, and top conection map coincide with the Thom isomorphism (cf. \cite{}) for the trivial rank one vector bundle 
+\begin{align*}
+Th:K^*(\partial N) \to K^{*+1}(\partial N \times (0,1))\cong  K^{*+1}(\partial N \times \mathbb{R}),
+\end{align*}
+\noindent showing that $$\partial = ev_1\circ ev_{0}^{-1}\circ Th = l!.$$
 
+Since $j^{*}$ is defined as the change of context of a (proyection or unitary) element $A\in M_{n}(C^{*}(N,\partial N))$ related by parcial isometries $v\in M_{m,n}(C^{*}(N,\partial N))$ with $v^{*}v=A$ in $K^{*}(N,\partial N)$, and by $w\in M_{m,n}(C^{*}(N))$ with $w^{*}w=A$ in $K^{*}(N)$, then taking $v=w$ we get all the possible relations in $K^{*}(N)$ for $A$, defining $j^{*}([A])$. This coincides with the assign $i_{N^{0}}!$, where by Section \ref{Extension por cero}, it is the zero extension to $N$ of all the elements of  $K^{*}(N,\partial N)\cong K^{*}(N^{0})$.
 
 
 
